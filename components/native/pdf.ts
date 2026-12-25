@@ -4,12 +4,13 @@ export type Printable={title:string;number:string;meta:string[];parties:string[]
 export async function download(invoice:Printable,u:Labels){
  const {jsPDF}=await import('jspdf').catch(()=>{throw new Error(u.loadError)});
  const doc=new jsPDF({unit:'pt',format:'a4',compress:true});
- doc.setProperties({title:invoice.title});
+ const title=invoice.title===u.proforma?invoice.title.toUpperCase():invoice.title;
+ doc.setProperties({title});
  let y=0;
  const ink='#301522',accent='#971043';
  function page(){
   doc.setFillColor('#ffacc3');doc.rect(0,0,596,98,'F');
-  doc.setTextColor(ink);doc.setFont('helvetica','bold');doc.setFontSize(25);doc.text(invoice.title,40,60);y=132;
+  doc.setTextColor(ink);doc.setFont('helvetica','bold');doc.setFontSize(25);doc.text(title,40,60);y=132;
  }
  page();
  function ensure(height:number){if(y+height>798){doc.addPage();page()}}

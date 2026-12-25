@@ -18,85 +18,61 @@
   "sections": [
     {
       "id": "hourly-billing",
-      "title": "Bill for time worked",
-      "body": "Reconcile your work notes with the billing period before totaling your hours. Use a description the client can match to the work they approved.",
-      "steps": [
-        {
-          "title": "Convert minutes to hours",
-          "body": "A session of 2 hours and 30 minutes is 2.5 hours, not 2.30. At an hourly rate of $80, that session comes to $200. Follow the rounding rules in your agreement, if any."
-        },
-        {
-          "title": "Leave out nonbillable time",
-          "body": "If your time log includes 30 minutes of internal admin and the agreement excludes it, take that time out before you invoice. Use the agreed billing window to avoid counting a session already on last month's bill."
-        },
-        {
-          "title": "Separate work at different rates",
-          "body": "If editing and consulting have different rates, give each its own line. Include the service period in the description when useful, so the client can compare the charge with the corresponding timesheet rather than asking which week it covers."
-        }
+      "title": "Turn a time log into hours",
+      "body": "Start with the hours the client approved. Group sessions that cover the same service at the same rate. Keep the dates in the description so the client can trace the charge back to the time log without seeing your private working notes.",
+      "items": [
+        "Convert minutes to a fraction of an hour. For a two-hour session followed by 45 minutes of revisions, enter 2.75 hours, not 2.45.",
+        "Enter the agreed hourly rate. At USD 80 an hour, those sessions come to USD 220.00 before tax or adjustments.",
+        "Keep different rates on different lines. If the client approved an extra hour of on-site work at USD 100, the two lines should add up to USD 320.00."
       ]
     },
     {
       "id": "project-billing",
-      "title": "Bill by project milestone",
-      "body": "A fixed-fee invoice should say which part of the project is due now. Quantity one works for a single agreed milestone even when the work took several sessions.",
-      "steps": [
-        {
-          "title": "Name the milestone",
-          "body": "For a $1,200 site refresh billed in two equal installments, use “Site refresh: approved design milestone” with a $600 unit price when that milestone is due. Keep the second installment off this bill until its agreed trigger."
-        },
-        {
-          "title": "Separate approved additions",
-          "body": "If the client approved an extra $90 for image sourcing, add it as a separate line with enough detail to identify the change. Don't silently fold it into the base fee, which the client may check against the original proposal."
-        },
-        {
-          "title": "Account for advance payments",
-          "body": "Check earlier invoices and transfers before you bill a balance. When a deposit has already been paid, explain the credit in the notes and make sure the amount requested reflects the remaining obligation."
-        }
+      "title": "Bill a milestone once",
+      "body": "A fixed fee follows the agreed deliverable rather than the time you spent on it. Check the scope before combining a project charge with an hourly line. Revisions included in a package shouldn’t appear again as extra work.",
+      "items": [
+        "Name the milestone the way it appears in the contract, such as ‘Brand guide, final handoff’. Use the fee for this stage rather than the full project value.",
+        "If the handoff is USD 600 and the client separately approved two extra hours at USD 75, the combined subtotal is USD 750.00.",
+        "Distinguish an advance from a price reduction. With no tax, a USD 200 deposit on that work leaves USD 550.00 to collect. The value of the work is still USD 750.00."
       ]
     },
     {
       "id": "currency-review",
-      "title": "Confirm the invoice currency",
-      "body": "Use the currency named in the agreement. The dollar sign alone doesn't tell an overseas client whether a charge is in US or Canadian dollars.",
+      "title": "Check the payment terms",
+      "body": "Before you confirm the figures, compare the preview with the agreement. A clear due date and an unambiguous currency help a client in another country schedule the transfer.",
       "items": [
-        {
-          "title": "Use one currency on the bill",
-          "body": "Read the amount and currency together: USD 600 and CAD 600 are different obligations. If an approved expense is recorded in another currency, agree on the conversion before adding it to the bill."
-        },
-        {
-          "title": "Check the payment instructions",
-          "body": "When a client pays across borders, check that the method you give them can receive the billed currency. If your agreement assigns transfer fees to one party, state that arrangement where the buyer can see it."
-        }
+        "Use the agreed code, such as CAD or USD. Changing the code labels the figures; it doesn’t fetch an exchange rate or convert the amounts.",
+        "Include a project reference and any remittance instructions in Notes. Check that they apply to this client, especially if you reused business details from an earlier job."
       ]
     },
     {
       "id": "related",
-      "title": "When details are scattered",
-      "body": "For assignments documented in a message thread instead of a timesheet, start with the [AI Invoice Generator for pasted messages](/) and review the extracted details against the original agreement."
+      "title": "Match the client’s records",
+      "body": "If an agency hired you on behalf of another business, check who is responsible for payment. Bill that entity and mention the end client’s campaign in the description. The agency can then match your work to its budget without having to ask for a replacement invoice."
     },
     {
       "id": "ownership",
-      "title": "Who runs this site",
-      "body": "This is an independent site run by its owner."
+      "title": "File the invoice with your log",
+      "body": "After you review the totals, export the watermark-free PDF. Keep it beside the approved hours, signed scope or delivery email. A browser draft is editable and can be cleared, so don’t depend on it to settle a future question about what you billed."
     },
     {
       "id": "finish",
-      "title": "Ready to bill for your work?",
-      "body": "[Create your project invoice](#tool)"
+      "title": "Ready to bill your work?",
+      "body": ""
     }
   ],
   "faq": [
     {
-      "question": "Where can I put a purchase order reference?",
-      "answer": "Put the purchase order reference in the notes. If the client requires it on every invoice, copy it exactly as they supplied it, including any leading zeros."
+      "question": "Should I enter 1.30 for an hour and a half?",
+      "answer": "Enter 1.5. The fractional part is a share of an hour, so 1.30 represents one hour and 18 minutes."
     },
     {
-      "question": "What if the client needs a document before approving the job?",
-      "answer": "Use the [proforma invoice generator](/proforma-invoice-generator/) for proposed charges and terms before you issue the actual bill. That keeps a document sent for approval distinct from an invoice requesting payment."
+      "question": "How do I describe a retainer?",
+      "answer": "Name the service period and what the fee covers. If the retainer includes ten hours, bill only approved work above that allowance as additional time."
     },
     {
-      "question": "Should I start a new sequence for each client?",
-      "answer": "You can use one sequence across clients if that fits your records. Use the [invoice number generator](/invoice-number-generator/) to continue from the last number in the sequence you choose. Avoid giving two different bills the same identifier."
+      "question": "Can I reuse my details for another client?",
+      "answer": "Yes. Save your business details in this browser and load them for the next job. Check the billing contact, invoice number and dates for each new invoice."
     }
   ],
   "schema": {

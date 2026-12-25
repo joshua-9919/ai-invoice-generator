@@ -13,89 +13,59 @@
   "sections": [
     {
       "id": "sample",
-      "title": "A sample project",
-      "body": "For a proposed workshop, enter Harbor Studio as the seller and a client’s organization as the buyer. Break the proposal into line items that the buyer can approve or question individually.",
-      "steps": [
-        {
-          "title": "Price the workshop",
-          "body": "Enter two sessions at $300 each. Name the sessions if they cover different topics; the client should be able to tell what the $600 covers without reading your original email."
-        },
-        {
-          "title": "Add materials separately",
-          "body": "Enter one materials fee at $75. That makes the proposed subtotal $675 before any applicable tax. A separate charge makes it clear what would change if the client supplies the materials."
-        },
-        {
-          "title": "Define the scope",
-          "body": "Note that the price covers up to 12 participants and that the date will be confirmed separately. This tells the client which part of the proposal still needs agreement."
-        }
+      "title": "Price a proposed order",
+      "body": "A buyer asks what a run of 24 printed menus would cost, including one proof. Put the print run and proof on separate lines so the buyer can change the order size without changing the proof fee.",
+      "items": [
+        "Enter ‘Printed menus’ with a quantity of 24 and a unit price of USD 5. The proposed charge is USD 120.00.",
+        "Add a line for one proof at USD 18. Before tax or discounts, the proposed order comes to USD 138.00.",
+        "If the buyer wants 36 menus instead, update the quantity. The proof still costs USD 18 and the revised subtotal is USD 198.00."
       ]
     },
     {
       "id": "estimate-vs-invoice",
-      "title": "Choose the right document",
-      "body": "Pick the document by what the client needs to do next, not by how polished it looks. The same workshop can call for a different document at each stage.",
+      "title": "What the document means",
+      "body": "The exported PDF is headed PROFORMA INVOICE. The title matters when the same document passes from a buyer to a purchasing team and then to accounts payable.",
       "items": [
-        {
-          "title": "Estimate for early planning",
-          "body": "Use an estimate when the client needs a rough budget while the scope is still open. For instance, you may not yet know whether the workshop needs one instructor or two."
-        },
-        {
-          "title": "Proforma for approval",
-          "body": "Use a proforma invoice when someone needs a specific breakdown to approve the spend. A client’s purchasing contact may want the proposed fees in invoice form before issuing a purchase order."
-        },
-        {
-          "title": "Invoice for billing",
-          "body": "When it’s time to request payment under the agreed terms, issue the actual bill with the [free online invoice generator](/online-invoice-generator-free/). Use the approved scope rather than an earlier version of the proposal."
-        }
+        "An early estimate can describe a range while the scope is still open. Agree on a specific quantity and price before presenting a single total.",
+        "A proforma sets out the proposed transaction for review. State which assumptions the price depends on and how long the offer stands.",
+        "A final invoice records the actual charge. Once the order is confirmed, use the final quantities and the appropriate billing document rather than just renaming the proposal file."
       ]
     },
     {
       "id": "before-sending",
-      "title": "Before you send",
-      "body": "Check the document against the latest proposal, then read it as if you were the person approving the purchase.",
-      "steps": [
-        {
-          "title": "Identify the buyer",
-          "body": "Check whether the purchasing contact wants the parent company or a subsidiary named. The person who requested the work may not be the entity approving the expense."
-        },
-        {
-          "title": "Confirm the invoice currency",
-          "body": "Use USD or another currency code rather than relying on a dollar sign alone. Check that any tax amount reflects the treatment you’ve confirmed for this transaction."
-        },
-        {
-          "title": "Check the terms",
-          "body": "If the price is valid only through a particular date, say so explicitly. Don’t present an offer expiration as a payment due date; the two dates answer different questions."
-        },
-        {
-          "title": "Read the finished preview",
-          "body": "Inspect long descriptions and notes for awkward line breaks. Check the document title as well, especially if the client forwards the file to someone who hasn’t seen your message."
-        }
+      "title": "Terms to confirm",
+      "body": "Read the preview as if you had received it without the email thread. The buyer should be able to tell what’s included and what they still need to agree to.",
+      "items": [
+        "Check both business names and the destination. A head office and a delivery address can be different places.",
+        "Specify the currency, unit of sale and any minimum order. A price per carton can look surprisingly low if the reader assumes it’s per item.",
+        "State whether freight is included. If it’s still unknown, say so in Terms instead of entering zero as a confirmed price.",
+        "Give a specific expiry date for the proposal. Distinguish that date from any payment deadline that will apply after acceptance."
       ]
     },
     {
       "id": "revisions",
-      "title": "When the scope changes",
-      "body": "If a client asks for a revision, keep a copy of what you sent before replacing it. In your message with the updated document, name the changed charge so the buyer knows which version to review."
+      "title": "Keep revisions distinct",
+      "body": "Give the revised proposal a reference the buyer can quote, such as PF-84-B. Note that it replaces PF-84-A and identify the change. Export a fresh PDF and keep the earlier version so you can trace exactly which price the buyer accepted."
     },
     {
       "id": "ownership",
-      "title": "Who runs this site",
-      "body": "This is an independent site run by its owner."
+      "title": "Check special requirements",
+      "body": "The form can present your figures, but it doesn’t establish a customs value or decide which taxes apply. If a carrier, bank or customs office requested the document, check its list of required statements and identifiers before sending it."
     },
     {
       "id": "finish",
       "title": "Prepare your proforma",
-      "body": "Use the tool above when your proposed charges are ready to review."
+      "body": ""
     }
   ],
   "faq": [
     {
-      "question": "What if my proposal is based on an email thread?",
-      "answer": "Use the [AI Invoice Generator](/) to turn the thread into an editable draft. Before using those details for a proposal, separate the terms the client accepted from alternatives that were only discussed."
+      "question": "Can I use the proforma as proof of payment?",
+      "answer": "No. It shows proposed charges, not a completed transfer. Keep a receipt or payment confirmation separately."
     },
     {
-      "question": "Can I use the same reference for a proforma and a bill?",
-      "answer": "Keep the proposal reference separate from the final invoice number if you need to distinguish the documents in your records. Use the [invoice number generator](/invoice-number-generator/) for the billing sequence and mention the earlier reference in your notes if the buyer needs it."
+      "question": "What if the buyer accepts only part of the order?",
+      "answer": "Remove the declined items, check whether the remaining quantity still qualifies for the quoted unit price and confirm the revised terms before issuing a final bill."
     }
   ],
   "schema": {

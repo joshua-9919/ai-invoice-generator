@@ -13,85 +13,58 @@
   "sections": [
     {
       "id": "number-formats",
-      "title": "Pick a number format",
-      "body": "Choose a format that makes sense when you see it in a bank memo or a client email. What matters is being able to find the corresponding bill later.",
+      "title": "Read the last number",
+      "body": "Look at the right end of your last issued reference. The generator advances the final run of digits by one. Everything before those digits is the prefix, including spaces, letters and punctuation.",
       "items": [
-        {
-          "title": "Plain sequence",
-          "body": "Use 42 followed by 43 if you keep one billing series and don’t need a label. This is a practical choice when you’re continuing a simple spreadsheet register."
-        },
-        {
-          "title": "Prefix and padding",
-          "body": "Use a prefix of INV- and four digits to turn a previous number of INV-0042 into INV-0043. The leading zeros are padding: they give early numbers the same width without changing their value."
-        },
-        {
-          "title": "Year in the prefix",
-          "body": "A number like 2027-001 can help when you file by billing year. If you restart the numeric sequence each year, keep the year in the full reference so the first bill of each year looks different."
-        }
+        "For INV-0042, leave Prefix empty to keep INV- and choose four digits. The next invoice is INV-0043. Entering just INV would remove the hyphen.",
+        "For STUDIO-2026-098, choose three digits. The result is STUDIO-2026-099. The year stays in the prefix and won’t change automatically in January.",
+        "For a plain counter like 859, choose three digits and leave Prefix empty. If you keep the default four digits, the number will instead read 0860."
       ]
     },
     {
       "id": "pick-start",
-      "title": "Move an existing sequence",
-      "body": "When switching tools, use your billing register rather than a draft folder as the record of which numbers you’ve issued.",
-      "steps": [
-        {
-          "title": "Find the latest issued number",
-          "body": "Look up the most recent issued number in the series you intend to keep. The latest file by modification date might be a correction to an older document, not the end of the sequence."
-        },
-        {
-          "title": "Use a starting value for a new series",
-          "body": "If nothing has been issued in the new series, choose the first value directly. For example, a starting value of 100 with a prefix of STUDIO- gives you STUDIO-100, not STUDIO-101."
-        },
-        {
-          "title": "Put the result on the bill",
-          "body": "Paste the copied number into the [free online invoice generator](/online-invoice-generator-free/). Record the reference you actually issued next to the client and issue date so a later search identifies the document."
-        }
+      "title": "Continue a series or start one",
+      "body": "Use Previous number for a series that already exists. Use Starting value when you know exactly which number to issue. Typing in one field clears the other so you can tell which rule applies.",
+      "items": [
+        "Starting value 25 with Prefix WEB- and four digits produces WEB-0025. Entering 25 as the previous number produces WEB-0026 instead.",
+        "Digits sets a minimum width from 1 to 20. A series doesn’t roll back to zero when it outgrows that width. With three digits, 999 advances to 1000.",
+        "If your last invoice ends in a letter, separate the series name from the counter. For a new series starting with East, enter EAST- in Prefix and the first unused integer in Starting value."
       ]
     },
     {
       "id": "duplicate-checks",
-      "title": "Check for duplicates",
-      "body": "The invoice number generator flags collisions with numbers known on this device. Treat the result as a local check, not a reservation of that number.",
+      "title": "Check for a number already in use",
+      "body": "Generating a number is not the same as issuing an invoice. Keep a register of references you’ve actually sent, including the issue date and customer for each one.",
       "items": [
-        {
-          "title": "Check elsewhere you bill",
-          "body": "If you’ve issued bills from a different browser or device, check your register there too. For example, your laptop may have no record of a bill sent from your phone."
-        },
-        {
-          "title": "Look up a match",
-          "body": "If a number is flagged, open the corresponding record before issuing anything. It could be the draft you meant to finish or a different bill whose number you shouldn’t reuse."
-        },
-        {
-          "title": "Coordinate shared billing",
-          "body": "If another person also prepares invoices, agree on who assigns the next reference. Otherwise both people can pick the same candidate before either adds it to the shared record."
-        }
+        "The browser checks the full result against numbers generated here and locally saved invoice drafts. A warning can mean you generated the same suggestion earlier without sending it.",
+        "A different browser, a colleague’s computer or cleared site data can leave gaps in that history. Compare the suggestion with your shared register before you use it.",
+        "If two people issue invoices, agree who records the next reference. Creating a number here doesn’t reserve it for the whole team or lock a row in your accounting system."
       ]
     },
     {
       "id": "handoff",
-      "title": "Use the full reference",
-      "body": "Ask clients to include the full reference in their payment memo, including any prefix and leading zeros. If the work began with a [proforma invoice](/proforma-invoice-generator/), use the final bill’s reference for payment correspondence."
+      "title": "Keep the reference intact",
+      "body": "Choose Copy invoice number to paste the result into your billing system, or Use in an invoice to take it into the manual editor. When saving a digits-only reference in a spreadsheet, format the column as text first. Otherwise the spreadsheet may turn 0025 into 25."
     },
     {
       "id": "ownership",
-      "title": "Who runs this site",
-      "body": "This is an independent site run by its owner."
+      "title": "Keep a record of changes",
+      "body": "If you discover a gap, check the draft folder and cancelled invoices before filling it. Record why a reference wasn’t used. Follow the numbering and correction rules that apply to your business."
     },
     {
       "id": "finish",
-      "title": "Get your next number",
-      "body": "Continue your sequence in the tool above."
+      "title": "Find your next reference",
+      "body": "Have the latest issued number ready."
     }
   ],
   "faq": [
     {
-      "question": "Should I fill a gap left by a voided invoice?",
-      "answer": "Keep the voided number in your own records with its status, rather than assigning it to an unrelated bill. That way, if someone finds a copy of the voided document, its reference still points to the right record."
+      "question": "Will changing the prefix reset the counter?",
+      "answer": "No. If the previous number is A-0049 and you enter B- as the new prefix, the result is B-0050. Use Starting value to choose a different counter."
     },
     {
-      "question": "What if my existing invoice numbers end in letters?",
-      "answer": "Use a numeric sequence for the part you want this tool to advance. If you’re preparing a bill with a one-off reference that doesn’t follow that pattern, enter the reference directly in the [freelance invoice generator](/freelance-invoice-generator/)."
+      "question": "Does generating numbers use an AI submission?",
+      "answer": "No. The calculation runs in your browser without AI. You can try different formats without using your daily parsing allowance."
     }
   ],
   "schema": {

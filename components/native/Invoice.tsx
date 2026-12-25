@@ -5,6 +5,13 @@ import {track} from '@/lib/shipsite-events';
 import {decimal,emptyDraft,emptyItem,totals,type Draft,type Item} from './amounts';
 import {extracted} from './extract';
 import {download,type Labels,type Printable} from './pdf';
+type Placement = 'sidebar'|'pdf';
+const partners:Partial<Record<Placement,{href:string;label:string}>>={};
+function Affiliate({where,u}:{where:Placement;u:Labels}){
+ const partner=partners[where];
+ if(!partner?.href.startsWith('https://')||!partner.label)return null;
+ return <aside><p>{u.affiliateDisclosure}</p><a href={partner.href} rel="sponsored nofollow noreferrer" onClick={()=>track('affiliate_click',{where})}>{partner.label}</a></aside>
+}
 export type Mode='manual'|'draft'|'project'|'proposal';
 type Sheet=Draft & {proforma:boolean;uncertain:string[];sourceTotal:string;sourceSubtotal:string};
 function fresh(mode:Mode,u:Labels):Sheet{
@@ -37,6 +44,17 @@ export function Invoice({mode,u}:{mode:Mode;u:Labels}){
  const [d,set]=useState(()=>fresh(mode,u)),[hydrated,init]=useState(false),[editing,edit]=useState(!ai),[source,write]=useState(''),[reviewed,review]=useState(false),[error,fail]=useState(''),[status,say]=useState(''),[notice,tell]=useState(''),[busy,work]=useState(false),[saving,save]=useState(false),[prior,keep]=useState<{d:Sheet;source:string;editing:boolean}|null>(null);
  const request=useRef<AbortController|null>(null);
  useEffect(()=>{try{const v=localStorage.getItem(key);if(v){const data=JSON.parse(v);if(data.items?.length&&Object.keys(fresh(mode,u)).every(k=>k in data)){makePrint(data,u);set(data);edit(true)}}}catch{tell(u.storageError)}init(true)},[key,mode,u]);
+ useEffect(()=>{
+   if(mode!=='manual')return;
+   const number=new URLSearchParams(window.location.hash.slice(1)).get('number');
+   if(!number||number.length>200||/[\r\n]/.test(number))return;
+   set(current=>({...current,number}));
+   const control=document.getElementById('number');
+   const options=control?.closest('details');
+   if(options)options.open=true;
+   control?.focus({preventScroll:true});
+   history.replaceState(history.state,'',location.pathname+location.search);
+ },[mode]);
  useEffect(()=>{if(hydrated&&!prior)try{if(JSON.stringify(d)===JSON.stringify(fresh(mode,u)))localStorage.removeItem(key);else localStorage.setItem(key,JSON.stringify(d))}catch{tell(u.storageError)}},[d,hydrated,key,mode,prior,u]);
  function change(p:Partial<Sheet>){set({...d,...p});review(false);say('');tell('')}
  function reset(){set(fresh(mode,u));review(false);write('');edit(!ai);fail('');say('');tell('')}
@@ -71,11 +89,11 @@ export function Invoice({mode,u}:{mode:Mode;u:Labels}){
  {!proposal&&field('notes',u.notes)}<label><input type="checkbox" checked={d.proforma} onChange={e=>change({proforma:e.target.checked})}/> {u.proforma}</label><button className="quiet" onClick={reset}>{u.clear}</button></div></details></div>;
  const output=<div data-tool-output data-state={ai||has?'success':'idle'} className="stack">{(has||ai)&&<Paper p={p}/>}
  {has&&<label className="review"><input type="checkbox" data-reviewed checked={reviewed} onChange={e=>{review(e.target.checked);say('')}}/>{u.checked}</label>}
- <PrimaryAction data-tool-primary aria-disabled={!ready||saving} aria-busy={saving} onClick={exportFile}>{saving?u.creating:ready?u.export:has&&!invalid?u.review:u.addDetails}</PrimaryAction>{status&&<small role="status">{status}</small>}</div>;
+ <PrimaryAction data-tool-primary aria-disabled={!ready||saving} aria-busy={saving} onClick={exportFile}>{saving?u.creating:ready?u.export:has&&!invalid?u.review:u.addDetails}</PrimaryAction>{status&&<small role="status">{status}</small>}{!prior&&<Affiliate where={status===u.created?'pdf':'sidebar'} u={u}/>}</div>;
  const notes=<div className="stack notes"><Field htmlFor="invoice-source" label={u.source}><textarea id="invoice-source" name="source" data-tool-input="source" placeholder={u.hint} value={source} readOnly={busy} onChange={e=>{write(e.target.value);fail('')}}/></Field><small>{u.privacy}</small>
  {busy&&<progress role="progressbar" aria-label={u.working} max="3" value="2"/>}
  <div className="start"><PrimaryAction aria-busy={busy} aria-disabled={busy||!source.trim()} data-tool-primary onClick={parse}>{busy?u.working:!source.trim()?u.addNotes:error?u.retry:u.generate}</PrimaryAction>
- {busy?<button className="quiet" onClick={()=>request.current?.abort('cancel')}>{u.cancel}</button>:<><button className="quiet" data-shipsite-sample onClick={sample}>{prior?u.restore:u.trySample}</button><button className="quiet" onClick={()=>edit(true)}>{d.items.some(i=>i.description)?u.edit:u.manual}</button></>}</div>{error&&<p role="alert">{error}</p>}</div>;
+ {busy?<button className="quiet" onClick={()=>request.current?.abort('cancel')}>{u.cancel}</button>:<><button className="quiet" data-shipsite-example data-shipsite-sample onClick={sample}>{prior?u.restore:u.trySample}</button><button className="quiet" onClick={()=>edit(true)}>{d.items.some(i=>i.description)?u.edit:u.manual}</button></>}</div>{error&&<p role="alert">{error}</p>}</div>;
  return <><div data-capability={mode} data-operation={mode} data-state={busy?'working':error&&!editing?'error':editing&&has?'success':'idle'}><ToolFrame id="tool" label={editing?u.preview:u.source} className={editing?'invoiceFrame':'noteFrame'} input={editing?editor:notes} result={editing?output:undefined} state={busy?'working':error&&!editing?'error':editing&&has?'success':'idle'} /></div>
- {(!ai||editing)&&<div className="sampleLine" data-shipsite-sample><b>{u.sample}</b><span>{project?'4 × 65 + 35':proposal?'630, Net 15':u.hint}</span><strong>{makePrint(example(mode,u),u).totals.at(-1)?.[1]}</strong><button className="quiet" onClick={sample}>{prior?u.restore:u.trySample}</button></div>}</>
+ {(!ai||editing)&&<div className="sampleLine" data-shipsite-sample><b>{u.sample}</b><span>{project?'4 × 65 + 35':proposal?'630, Net 15':u.hint}</span><strong>{makePrint(example(mode,u),u).totals.at(-1)?.[1]}</strong><button className="quiet" data-shipsite-example onClick={sample}>{prior?u.restore:u.trySample}</button></div>}</>
 }

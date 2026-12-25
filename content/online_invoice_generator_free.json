@@ -18,85 +18,61 @@
   "sections": [
     {
       "id": "manual-review",
-      "title": "Check the billing details",
-      "body": "Use the manual invoice when the information is already in front of you. Review the draft against the agreement before treating it as a bill the client can act on.",
-      "steps": [
-        {
-          "title": "Identify both parties",
-          "body": "Use the business name your client expects to see on the bill. On the buyer side, use the name from the purchase order or contract rather than the name of the person who requested the work."
-        },
-        {
-          "title": "Separate the dates",
-          "body": "The issue date tells the client when you billed them. The due date says when payment is expected. If the terms say payment is due 15 days after issue, check the actual calendar date before entering it."
-        },
-        {
-          "title": "Check the tax amount",
-          "body": "If sales tax applies, verify which charges are taxable and what amount belongs on the invoice before entering it. A blank tax field is not a determination that no tax is owed."
-        }
+      "title": "From a work order to a bill",
+      "body": "Keep the order open while you fill in the form. The name on the order may differ from the person who requested the work. Use the billing name that accounts payable expects to see.",
+      "items": [
+        "Put your business in From and the customer in Bill to. Add the addresses in More options if the customer needs them.",
+        "Give each deliverable its own line. A description like ‘June equipment hire, 3 days’ is easier to match to an order than ‘Services’.",
+        "Check the currency before entering a unit price. A currency code tells the reader which dollars you mean; changing it doesn’t convert your rates."
       ]
     },
     {
       "id": "sample",
-      "title": "Try a one-line invoice",
-      "body": "For a fictional example, North Studio is billing Fern Books for proofreading a spring catalog. Both parties agreed to a single fee of $240 for the full catalog.",
-      "steps": [
-        {
-          "title": "Describe the deliverable",
-          "body": "Use “Spring catalog proofreading, final copy” rather than “services.” The more specific description tells the buyer which delivery the bill covers without requiring a separate explanation by email."
-        },
-        {
-          "title": "Enter the agreed charge",
-          "body": "Use a quantity of one and a unit price of $240. The line amount is $240. The subtotal represents that single charge before any applicable tax; it is not a record of payment."
-        },
-        {
-          "title": "State the payment terms",
-          "body": "Add the payment instructions you have agreed to share with the client in the notes. If payment requires a reference, say what to use so you can identify the transfer later."
-        }
+      "title": "A three-day rental",
+      "body": "Suppose a studio hires your lights at USD 40 a day and agrees to a single delivery charge of USD 15. The delivery covers the whole booking, so it belongs on a separate row.",
+      "items": [
+        "For lighting hire, enter 3 for Quantity and 40 for Unit price. Check that the line comes to USD 120.00.",
+        "Choose Add line item. Enter delivery, a quantity of 1 and a unit price of 15. The subtotal should now read USD 135.00.",
+        "If the studio extends the rental by one day, change just the first quantity to 4. The new subtotal is USD 175.00. The delivery charge stays the same."
       ]
     },
     {
       "id": "local-pdf",
-      "title": "Review and save the PDF",
-      "body": "The live preview and watermark-free PDF export are made in your browser. Read the preview as if you were the person receiving the bill.",
-      "steps": [
-        {
-          "title": "Look for awkward breaks",
-          "body": "Check long business names, multiline addresses, and descriptions that wrap. If a description is hard to scan, shorten it to the billable deliverable and keep supporting detail in the message you send with the invoice."
-        },
-        {
-          "title": "Open the downloaded file",
-          "body": "Give the file a recognizable name, such as invoice-104-fern-books.pdf. Open that saved copy before you attach it so you can confirm you picked the intended document rather than an older draft with a similar filename."
-        }
+      "title": "What the PDF includes",
+      "body": "The browser creates the PDF from the invoice fields. Review the preview rather than relying on your original worksheet. A small change to a quantity can affect several figures at once.",
+      "items": [
+        "Look at the balance after any discount, tax and deposit. If the customer has already paid part of the bill, the total and the amount still due should differ.",
+        "Confirm that you’ve checked the details and totals, then export the watermark-free PDF. Open it from your downloads and check the page breaks and payment instructions."
       ]
     },
     {
       "id": "related",
-      "title": "Start from a message",
-      "body": "If the details are scattered through email or chat, use the [AI Invoice Generator for pasted text](/) to turn the relevant excerpt into a draft instead of copying each charge by hand."
+      "title": "A reference for both sides",
+      "body": "Use a number you haven’t issued before. A client’s purchase order is useful in Notes, but it may cover several bills. Keeping your own reference separate lets you trace each payment even if the client repeats the same order number."
     },
     {
       "id": "ownership",
-      "title": "Who runs this site",
-      "body": "This is an independent site run by its owner."
+      "title": "Keep the issued version",
+      "body": "Save the PDF with the corresponding order and delivery record. The editable draft lives in this browser and can change the next time you use the form. Clearing site data can remove it. A separate copy gives you a record of the exact document the customer received."
     },
     {
       "id": "finish",
-      "title": "Ready to create your invoice?",
-      "body": "[Create your invoice](#tool)"
+      "title": "Ready to make your invoice?",
+      "body": ""
     }
   ],
   "faq": [
     {
-      "question": "Will my draft be there on another device?",
-      "answer": "No. Drafts and reusable business details are stored in the browser you used. Clearing that browser's site data removes them. See the [privacy policy](/privacy/) for how the site handles your information."
+      "question": "Is there a daily limit on manual invoices?",
+      "answer": "No. Manual entry and PDF export are free, require no sign-in and don’t use AI submissions."
     },
     {
-      "question": "What if I don’t know the next invoice number?",
-      "answer": "Check the last number in your own records first, then use the [invoice number generator](/invoice-number-generator/) to continue the sequence. Your own records are the reference if you have issued bills elsewhere."
+      "question": "What do I put in Quantity for a flat charge?",
+      "answer": "Enter 1 for a single agreed fee and put the entire fee in Unit price. Use a larger quantity only when the price applies to each unit."
     },
     {
-      "question": "Does creating the invoice collect the payment?",
-      "answer": "No. An invoice records what you are asking the client to pay. Send the file to the client yourself and use the payment method you arranged with them."
+      "question": "Does exporting send the bill to my customer?",
+      "answer": "No. Export saves a file to your device. Attach it to your own message or upload it to the client’s billing portal."
     }
   ],
   "schema": {

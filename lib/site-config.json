@@ -6,780 +6,364 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "AI Invoice Generator | Free Invoice Maker",
-    "description": "Use AI Invoice Generator to turn notes into an invoice, or fill one in for free. Review it and download a watermark-free PDF without signing in.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "AI Invoice Generator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "dc74f9379990aee8d019b51ae3e08503adf9c294f06794960d4156072412f35c",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:0c7178b78e85d8b27b2523b7da98373bfa58db280c37b0cdd94afe41f583d104",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/online-invoice-generator-free/",
-    "contentKey": "online_invoice_generator_free",
-    "title": "Online Invoice Generator Free | AI Invoice Generator",
-    "description": "Use AI Invoice Generator to make an online invoice free of charge. Enter your billing details, review the invoice, and save a watermark-free PDF.",
-    "index": true,
-    "canonical": "/online-invoice-generator-free/",
-    "navLabel": "Free Invoice Generator",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/online-invoice-generator-free/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "89406728711928f164ed7dbb74b1b432d7f2d3cd1fe5bee60f43613efc804f1e",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:649547bacc84844a10bbaaae66c9027027b7340d60f6cdf6bc5244e4fe86b759",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/freelance-invoice-generator/",
-    "contentKey": "freelance_invoice_generator",
-    "title": "Freelance Invoice Generator | AI Invoice Generator",
-    "description": "Use the freelance invoice generator from AI Invoice Generator to bill for hours, fixed project fees, and milestones on one editable invoice.",
-    "index": true,
-    "canonical": "/freelance-invoice-generator/",
-    "navLabel": "Freelance Invoice Generator",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/freelance-invoice-generator/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "6ed8a25a952139cee48d87cc7c2d89777e63aec1577ad7704727c7265efac344",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:5892b5ab86cdfaf23ac3788667d0b787e05dd949350d47e445aa826736221512",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/proforma-invoice-generator/",
-    "contentKey": "proforma_invoice_generator",
-    "title": "Proforma Invoice Generator | AI Invoice Generator",
-    "description": "Use the free proforma invoice generator to show a client proposed charges and terms. Review the preview and download a watermark-free PDF.",
-    "index": true,
-    "canonical": "/proforma-invoice-generator/",
-    "navLabel": "Proforma Invoice Generator",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/proforma-invoice-generator/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "552c7ba1064c4fd62d4ec8e8c1b920e7421cbe187c72a66a62388e83cf8ceab6",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:8ffd1eb0f24f41593da4e09b09cf669569f4bbdd45cd5219ac360368a6880058",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/invoice-number-generator/",
-    "contentKey": "invoice_number_generator",
-    "title": "Invoice Number Generator | AI Invoice Generator",
-    "description": "Use the invoice number generator to copy the next number in your sequence and check for matches among invoice numbers known on this device.",
-    "index": true,
-    "canonical": "/invoice-number-generator/",
-    "navLabel": "Invoice Number Generator",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/invoice-number-generator/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "1a246fdb1d038616189a4f03424788cfc9bc4ba3d6dd468af7904c2101647088",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:1e650e71a06a8b8ab4e50874632ab7ed384d495e55a92fa75ad06c1b62a9d4c2",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "AI Invoice Generator | Privacy",
-    "description": "See what stays in your browser, what is sent for AI parsing, and what information is used to operate the site.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a671abb748011ff37bb4cf02f02f4d1854ab57a78bbfeb80a19553f87e43525b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:18cb01b265b64cdf6fb9cf97eeae917bfaf133f0561ca398bbdc1fcc2a94d8e7",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "AI Invoice Generator | Terms of Use",
-    "description": "Read the terms for preparing invoice drafts, checking your figures, and joining the waitlist.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "37880149e3827c6792510666d0f1f72aaf19bb0ab0e352fe27cb30fb1a51a310",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:08cd2e6cd496c22f8d5bc118cfb6c31dd8bed6a3b370df5cfe0745e28cb2e67d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "AI Invoice Generator | About",
-    "description": "See who runs the site and how it turns freelance work notes into invoice drafts you can review.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "fac8fab3ce0b108915c46c5459419bb7664505defe92164adf9a7756e77468d2",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:008cb8da3818924bf54598c450fbc055af6f628776c7234f9699f157d4c83b7b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "AI Invoice Generator | Contact",
-    "description": "Report a problem with an invoice draft or PDF, suggest a change, or ask about your data.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8990fe8166e5ec879e59fa2420cf3d57f841755a699778b89427d27d41bb549b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:691fd7abfa86250112215a599f5cb5c2a8c210af1f526b527e9fa6379519df33",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "AI Invoice Generator | Cookies and Browser Storage",
-    "description": "See which invoice details your browser saves and what happens when you clear saved site data.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "AI Invoice Generator | Cookies and Browser Storage",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "108054ed423b1847eec62af1bd8f488359f78743ef32b7536fdca80ffe583da7",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:7c21cf6ecb36e77600014e1688af3c825850bac4f9011addacbe41649d0e70bf",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-25"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Invoice Generator | Free Invoice Maker",
+      "description": "Use AI Invoice Generator to turn notes into an invoice, or fill one in for free. Review it and download a watermark-free PDF without signing in.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "AI Invoice Generator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "dc74f9379990aee8d019b51ae3e08503adf9c294f06794960d4156072412f35c",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:0c7178b78e85d8b27b2523b7da98373bfa58db280c37b0cdd94afe41f583d104",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/online-invoice-generator-free/",
+      "contentKey": "online_invoice_generator_free",
+      "title": "Online Invoice Generator Free | AI Invoice Generator",
+      "description": "Use AI Invoice Generator to make an online invoice free of charge. Enter your billing details, review the invoice, and save a watermark-free PDF.",
+      "index": true,
+      "canonical": "/online-invoice-generator-free",
+      "navLabel": "Free Invoice Generator",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/online-invoice-generator-free/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "89406728711928f164ed7dbb74b1b432d7f2d3cd1fe5bee60f43613efc804f1e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:649547bacc84844a10bbaaae66c9027027b7340d60f6cdf6bc5244e4fe86b759",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/freelance-invoice-generator/",
+      "contentKey": "freelance_invoice_generator",
+      "title": "Freelance Invoice Generator | AI Invoice Generator",
+      "description": "Use the freelance invoice generator from AI Invoice Generator to bill for hours, fixed project fees, and milestones on one editable invoice.",
+      "index": true,
+      "canonical": "/freelance-invoice-generator",
+      "navLabel": "Freelance Invoice Generator",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/freelance-invoice-generator/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6ed8a25a952139cee48d87cc7c2d89777e63aec1577ad7704727c7265efac344",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:5892b5ab86cdfaf23ac3788667d0b787e05dd949350d47e445aa826736221512",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/proforma-invoice-generator/",
+      "contentKey": "proforma_invoice_generator",
+      "title": "Proforma Invoice Generator | AI Invoice Generator",
+      "description": "Use the free proforma invoice generator to show a client proposed charges and terms. Review the preview and download a watermark-free PDF.",
+      "index": true,
+      "canonical": "/proforma-invoice-generator",
+      "navLabel": "Proforma Invoice Generator",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/proforma-invoice-generator/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "552c7ba1064c4fd62d4ec8e8c1b920e7421cbe187c72a66a62388e83cf8ceab6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:8ffd1eb0f24f41593da4e09b09cf669569f4bbdd45cd5219ac360368a6880058",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/invoice-number-generator/",
+      "contentKey": "invoice_number_generator",
+      "title": "Invoice Number Generator | AI Invoice Generator",
+      "description": "Use the invoice number generator to copy the next number in your sequence and check for matches among invoice numbers known on this device.",
+      "index": true,
+      "canonical": "/invoice-number-generator",
+      "navLabel": "Invoice Number Generator",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/invoice-number-generator/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1a246fdb1d038616189a4f03424788cfc9bc4ba3d6dd468af7904c2101647088",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:1e650e71a06a8b8ab4e50874632ab7ed384d495e55a92fa75ad06c1b62a9d4c2",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "AI Invoice Generator | Privacy",
+      "description": "See what stays in your browser, what is sent for AI parsing, and what information is used to operate the site.",
+      "index": true,
+      "canonical": "/privacy",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a671abb748011ff37bb4cf02f02f4d1854ab57a78bbfeb80a19553f87e43525b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:18cb01b265b64cdf6fb9cf97eeae917bfaf133f0561ca398bbdc1fcc2a94d8e7",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "AI Invoice Generator | Terms of Use",
+      "description": "Read the terms for preparing invoice drafts, checking your figures, and joining the waitlist.",
+      "index": true,
+      "canonical": "/terms",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "37880149e3827c6792510666d0f1f72aaf19bb0ab0e352fe27cb30fb1a51a310",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:08cd2e6cd496c22f8d5bc118cfb6c31dd8bed6a3b370df5cfe0745e28cb2e67d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "AI Invoice Generator | About",
+      "description": "See who runs the site and how it turns freelance work notes into invoice drafts you can review.",
+      "index": true,
+      "canonical": "/about",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fac8fab3ce0b108915c46c5459419bb7664505defe92164adf9a7756e77468d2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:008cb8da3818924bf54598c450fbc055af6f628776c7234f9699f157d4c83b7b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "AI Invoice Generator | Contact",
+      "description": "Report a problem with an invoice draft or PDF, suggest a change, or ask about your data.",
+      "index": true,
+      "canonical": "/contact",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8990fe8166e5ec879e59fa2420cf3d57f841755a699778b89427d27d41bb549b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:691fd7abfa86250112215a599f5cb5c2a8c210af1f526b527e9fa6379519df33",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "AI Invoice Generator | Cookies and Browser Storage",
+      "description": "See which invoice details your browser saves and what happens when you clear saved site data.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "AI Invoice Generator | Cookies and Browser Storage",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "108054ed423b1847eec62af1bd8f488359f78743ef32b7536fdca80ffe583da7",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7c21cf6ecb36e77600014e1688af3c825850bac4f9011addacbe41649d0e70bf",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25"
+    }
+  ],
   "nav": [
-  {
-    "label": "Invoice tools",
-    "href": "/online-invoice-generator-free/"
-  }
-],
+    {
+      "label": "Invoice tools",
+      "href": "/online-invoice-generator-free/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#ffd0dd",
-  "surface": "#fffafb",
-  "text": "#331324",
-  "accent": "#971043",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "progressappearance:none;border:0;background:#ffd0ddprogress:",
-    "[data-state=result] output,[data-state=success] outputanimat"
-  ],
-  "typeScale": 1.25,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#ffd0dd",
     "surface": "#fffafb",
     "text": "#331324",
     "accent": "#971043",
-    "secondary": "#ffacc3",
-    "gradient": {
-      "angle": 195,
-      "from": "#f3b9cb",
-      "to": "#e096af"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "progressappearance:none;border:0;background:#ffd0ddprogress:",
+      "[data-state=result] output,[data-state=success] outputanimat"
+    ],
+    "typeScale": 1.25,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#ffd0dd",
+      "surface": "#fffafb",
+      "text": "#331324",
+      "accent": "#971043",
+      "secondary": "#ffacc3",
+      "gradient": {
+        "angle": 195,
+        "from": "#f3b9cb",
+        "to": "#e096af"
+      },
+      "font": "'Public Sans', sans-serif",
+      "headingFont": "'Red Hat Display', sans-serif"
     },
-    "font": "'Public Sans', sans-serif",
-    "headingFont": "'Red Hat Display', sans-serif"
-  },
-  "variantDefaults": {},
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1
-    },
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Start with the agreement",
-    "lede": "Paste the part of the conversation that establishes what the client agreed to pay."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1
       },
-      {
-        "type": "hero"
-      },
-      {
-        "type": "tool",
-        "variant": "粉红复写联点选金额同显原句",
-        "capability": "draft"
-      },
-      {
-        "type": "steps",
-        "source": "source"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "steps",
-            "source": "review",
-            "span": 8
-          },
-          {
-            "type": "aside",
-            "span": 4,
-            "children": [
-              {
-                "type": "media",
-                "source": "review"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "source": "limits"
-      },
-      {
-        "type": "steps",
-        "source": "export"
-      },
-      {
-        "type": "prose",
-        "source": "related"
-      },
-      {
-        "type": "prose",
-        "source": "ownership"
-      },
-      {
-        "type": "faq"
-      },
-      {
-        "type": "actions",
-        "source": "finish"
-      },
-      {
-        "type": "footer"
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/online-invoice-generator-free/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "tool",
-          "capability": "manual"
-        },
-        {
-          "type": "steps",
-          "source": "manual-review"
-        },
-        {
-          "type": "prose",
-          "source": "sample"
-        },
-        {
-          "type": "prose",
-          "source": "local-pdf"
-        },
-        {
-          "type": "prose",
-          "source": "related"
-        },
-        {
-          "type": "prose",
-          "source": "ownership"
-        },
-        {
-          "type": "faq"
-        },
-        {
-          "type": "actions",
-          "source": "finish"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Start with the agreement",
+      "lede": "Paste the part of the conversation that establishes what the client agreed to pay."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/freelance-invoice-generator/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "tool",
-          "capability": "project"
-        },
-        {
-          "type": "group",
-          "children": [
-            {
-              "type": "prose",
-              "source": "hourly-billing"
-            },
-            {
-              "type": "prose",
-              "source": "project-billing"
-            }
-          ]
-        },
-        {
-          "type": "steps",
-          "source": "currency-review"
-        },
-        {
-          "type": "prose",
-          "source": "related"
-        },
-        {
-          "type": "prose",
-          "source": "ownership"
-        },
-        {
-          "type": "faq"
-        },
-        {
-          "type": "actions",
-          "source": "finish"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/proforma-invoice-generator/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "tool",
-          "capability": "proposal"
-        },
-        {
-          "type": "prose",
-          "source": "sample"
-        },
-        {
-          "type": "prose",
-          "source": "estimate-vs-invoice"
-        },
-        {
-          "type": "steps",
-          "source": "before-sending"
-        },
-        {
-          "type": "prose",
-          "source": "revisions"
-        },
-        {
-          "type": "prose",
-          "source": "ownership"
-        },
-        {
-          "type": "faq"
-        },
-        {
-          "type": "actions",
-          "source": "finish"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/invoice-number-generator/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "tool",
-          "capability": "sequence"
-        },
-        {
-          "type": "prose",
-          "source": "number-formats"
-        },
-        {
-          "type": "steps",
-          "source": "pick-start"
-        },
-        {
-          "type": "prose",
-          "source": "duplicate-checks"
-        },
-        {
-          "type": "prose",
-          "source": "handoff"
-        },
-        {
-          "type": "prose",
-          "source": "ownership"
-        },
-        {
-          "type": "faq"
-        },
-        {
-          "type": "actions",
-          "source": "finish"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "group",
-          "variant": "实际联系表单和发送状态",
-          "children": [
-            {
-              "type": "prose",
-              "source": "report"
-            },
-            {
-              "type": "prose",
-              "source": "requests"
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "privacy"
-        },
-        {
-          "type": "prose",
-          "source": "support-scope"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "steps",
-          "source": "method"
-        },
-        {
-          "type": "prose",
-          "source": "boundaries"
-        },
-        {
-          "type": "prose",
-          "source": "ownership"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "ai-processing"
-        },
-        {
-          "type": "prose",
-          "source": "usage-data"
-        },
-        {
-          "type": "prose",
-          "source": "messages"
-        },
-        {
-          "type": "prose",
-          "source": "privacy-requests"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "review"
-        },
-        {
-          "type": "prose",
-          "source": "permission"
-        },
-        {
-          "type": "prose",
-          "source": "access"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "stored-data"
-        },
-        {
-          "type": "steps",
-          "source": "clear-data"
-        },
-        {
-          "type": "prose",
-          "source": "sent-data"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -846,415 +430,849 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/online-invoice-generator-free/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "capability": "manual"
+          },
+          {
+            "type": "steps",
+            "source": "manual-review"
+          },
+          {
+            "type": "prose",
+            "source": "sample"
+          },
+          {
+            "type": "prose",
+            "source": "local-pdf"
+          },
+          {
+            "type": "prose",
+            "source": "related"
+          },
+          {
+            "type": "prose",
+            "source": "ownership"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "finish"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/freelance-invoice-generator/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "capability": "project"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "hourly-billing"
+              },
+              {
+                "type": "prose",
+                "source": "project-billing"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "source": "currency-review"
+          },
+          {
+            "type": "prose",
+            "source": "related"
+          },
+          {
+            "type": "prose",
+            "source": "ownership"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "finish"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/proforma-invoice-generator/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "capability": "proposal"
+          },
+          {
+            "type": "prose",
+            "source": "sample"
+          },
+          {
+            "type": "prose",
+            "source": "estimate-vs-invoice"
+          },
+          {
+            "type": "steps",
+            "source": "before-sending"
+          },
+          {
+            "type": "prose",
+            "source": "revisions"
+          },
+          {
+            "type": "prose",
+            "source": "ownership"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "finish"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/invoice-number-generator/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "capability": "sequence"
+          },
+          {
+            "type": "prose",
+            "source": "number-formats"
+          },
+          {
+            "type": "steps",
+            "source": "pick-start"
+          },
+          {
+            "type": "prose",
+            "source": "duplicate-checks"
+          },
+          {
+            "type": "prose",
+            "source": "handoff"
+          },
+          {
+            "type": "prose",
+            "source": "ownership"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "finish"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "group",
+            "variant": "实际联系表单和发送状态",
+            "children": [
+              {
+                "type": "prose",
+                "source": "report"
+              },
+              {
+                "type": "prose",
+                "source": "requests"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "privacy"
+          },
+          {
+            "type": "prose",
+            "source": "support-scope"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "method"
+          },
+          {
+            "type": "prose",
+            "source": "boundaries"
+          },
+          {
+            "type": "prose",
+            "source": "ownership"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "ai-processing"
+          },
+          {
+            "type": "prose",
+            "source": "usage-data"
+          },
+          {
+            "type": "prose",
+            "source": "messages"
+          },
+          {
+            "type": "prose",
+            "source": "privacy-requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "review"
+          },
+          {
+            "type": "prose",
+            "source": "permission"
+          },
+          {
+            "type": "prose",
+            "source": "access"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "stored-data"
+          },
+          {
+            "type": "steps",
+            "source": "clear-data"
+          },
+          {
+            "type": "prose",
+            "source": "sent-data"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "粉红复写联点选金额同显原句",
+            "capability": "draft"
+          },
+          {
+            "type": "steps",
+            "source": "source"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "steps",
+                "source": "review",
+                "span": 8
+              },
+              {
+                "type": "aside",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "review"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "steps",
+            "source": "export"
+          },
+          {
+            "type": "prose",
+            "source": "related"
+          },
+          {
+            "type": "prose",
+            "source": "ownership"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "finish"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "draft",
-    "title": "AI Invoice Generator",
-    "jtbd": "Turn pasted notes, email, or chat into a source-checked editable invoice draft and export the reviewed invoice as a watermark-free PDF.",
-    "inputs": [
-      {
-        "id": "source",
-        "kind": "text",
-        "label": "Paste work notes, email, or chat",
-        "required": true,
-        "multiline": true,
-        "typical": {
+    {
+      "id": "draft",
+      "title": "AI Invoice Generator",
+      "jtbd": "Turn pasted notes, email, or chat into a source-checked editable invoice draft and export the reviewed invoice as a watermark-free PDF.",
+      "inputs": [
+        {
+          "id": "source",
           "kind": "text",
-          "profile": "一至十段英文工时与报价聊天，约100至2000字符"
+          "label": "Paste work notes, email, or chat",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "一至十段英文工时与报价聊天，约100至2000字符"
+          }
         }
-      }
-    ],
-    "output": {
-      "label": "Invoice draft",
-      "description": "可编辑原文核对、空项与冲突提示、实时预览和本机无水印文件；等待时标示真实请求阶段"
+      ],
+      "output": {
+        "label": "Invoice draft",
+        "description": "可编辑原文核对、空项与冲突提示、实时预览和本机无水印文件；等待时标示真实请求阶段"
+      },
+      "acceptance": [
+        {
+          "id": "notes",
+          "given": {
+            "source": "From Pine Studio to Oak Cafe. Website copy edits, 2 hours at USD 50/hour."
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Oak Cafe"
+            },
+            {
+              "do": "click",
+              "target": "[data-reviewed]"
+            },
+            {
+              "do": "download",
+              "target": "Export watermark-free PDF",
+              "type": "pdf"
+            }
+          ]
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "主动提交经同源 Worker 发往 Cloudflare Workers AI；浏览器规则无法代替站长要求的真实语义提取，正文不记录。"
     },
-    "acceptance": [
-      {
-        "id": "notes",
-        "given": {
-          "source": "From Pine Studio to Oak Cafe. Website copy edits, 2 hours at USD 50/hour."
+    {
+      "id": "manual",
+      "title": "Free Invoice Generator",
+      "jtbd": "Turn manually entered client, business, and line-item details into a live invoice preview and a watermark-free PDF.",
+      "inputs": [
+        {
+          "id": "seller",
+          "kind": "text",
+          "label": "From",
+          "required": true
         },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
+        {
+          "id": "buyer",
+          "kind": "text",
+          "label": "Bill to",
+          "required": true
+        },
+        {
+          "id": "item",
+          "kind": "text",
+          "label": "Description",
+          "required": true
+        },
+        {
+          "id": "qty",
+          "kind": "number",
+          "label": "Quantity",
+          "required": true
+        },
+        {
+          "id": "rate",
+          "kind": "number",
+          "label": "Unit price",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Invoice preview",
+        "description": "实时明细、总额与无水印文件"
+      },
+      "acceptance": [
+        {
+          "id": "pair",
+          "given": {
+            "seller": "Oak",
+            "buyer": "Pine",
+            "item": "Design",
+            "qty": "3",
+            "rate": "75"
           },
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "success",
-            "timeoutMs": 8000
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "225"
+            },
+            {
+              "do": "click",
+              "target": "[data-reviewed]"
+            },
+            {
+              "do": "download",
+              "target": "Export watermark-free PDF",
+              "type": "pdf"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "手填和文件生成均在浏览器内。"
+    },
+    {
+      "id": "project",
+      "title": "Freelance Invoice Generator",
+      "jtbd": "Turn entered freelance hours, rates, and fixed fees into an editable project invoice and a watermark-free PDF.",
+      "inputs": [
+        {
+          "id": "hours",
+          "kind": "number",
+          "label": "Hours",
+          "required": true
+        },
+        {
+          "id": "rate",
+          "kind": "number",
+          "label": "Hourly rate",
+          "required": true
+        },
+        {
+          "id": "fee",
+          "kind": "number",
+          "label": "Fixed fee",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Project invoice",
+        "description": "可改工时行、固定费行与合计下载"
+      },
+      "acceptance": [
+        {
+          "id": "mixed",
+          "given": {
+            "hours": "4",
+            "rate": "65",
+            "fee": "35"
           },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Oak Cafe"
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "295"
+            },
+            {
+              "do": "click",
+              "target": "[data-reviewed]"
+            },
+            {
+              "do": "download",
+              "target": "Export watermark-free PDF",
+              "type": "pdf"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "只在本机计算与下载。"
+    },
+    {
+      "id": "proposal",
+      "title": "Proforma Invoice Generator",
+      "jtbd": "Turn entered parties, proposed charges, and terms into a clearly labeled proforma preview and a watermark-free PDF.",
+      "inputs": [
+        {
+          "id": "seller",
+          "kind": "text",
+          "label": "From",
+          "required": true
+        },
+        {
+          "id": "buyer",
+          "kind": "text",
+          "label": "Bill to",
+          "required": true
+        },
+        {
+          "id": "charge",
+          "kind": "number",
+          "label": "Proposed charge",
+          "required": true
+        },
+        {
+          "id": "terms",
+          "kind": "text",
+          "label": "Terms",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Proforma invoice",
+        "description": "拟议费用条款与明确标头的实时预览和文件"
+      },
+      "acceptance": [
+        {
+          "id": "quote",
+          "given": {
+            "seller": "Oak",
+            "buyer": "Pine",
+            "charge": "630",
+            "terms": "Net 15"
           },
-          {
-            "do": "click",
-            "target": "[data-reviewed]"
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Proforma"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "630"
+            },
+            {
+              "do": "click",
+              "target": "[data-reviewed]"
+            },
+            {
+              "do": "download",
+              "target": "Export watermark-free PDF",
+              "type": "pdf"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "拟议报价只留在浏览器。"
+    },
+    {
+      "id": "sequence",
+      "title": "Invoice Number Generator",
+      "jtbd": "Generate and copy the next invoice number from a prefix, previous number or starting value, and padding, and flag collisions with numbers known on this device.",
+      "inputs": [
+        {
+          "id": "prefix",
+          "kind": "text",
+          "label": "Prefix"
+        },
+        {
+          "id": "previous",
+          "kind": "text",
+          "label": "Previous number"
+        },
+        {
+          "id": "start",
+          "kind": "number",
+          "label": "Starting value"
+        },
+        {
+          "id": "padding",
+          "kind": "number",
+          "label": "Digits",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Invoice number",
+        "description": "补位编号、本机冲突提示、复制反馈与带入草稿"
+      },
+      "acceptance": [
+        {
+          "id": "next",
+          "given": {
+            "prefix": "INV-",
+            "previous": "INV-0042",
+            "padding": "4"
           },
-          {
-            "do": "download",
-            "target": "Export watermark-free PDF",
-            "type": "pdf"
-          }
-        ]
-      }
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "INV-0043"
+            },
+            {
+              "do": "click",
+              "target": "Copy invoice number"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Copied"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "只与本机已知编号比较。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn pasted notes, email, or chat into a source-checked editable invoice draft and export the reviewed invoice as a watermark-free PDF.",
+      "Turn manually entered client, business, and line-item details into a live invoice preview and a watermark-free PDF.",
+      "Turn entered freelance hours, rates, and fixed fees into an editable project invoice and a watermark-free PDF.",
+      "Turn entered parties, proposed charges, and terms into a clearly labeled proforma preview and a watermark-free PDF.",
+      "Generate and copy the next invoice number from a prefix, previous number or starting value, and padding, and flag collisions with numbers known on this device."
     ],
-    "execution": "server",
-    "privacy": "upload-ephemeral",
-    "privacyNote": "主动提交经同源 Worker 发往 Cloudflare Workers AI；浏览器规则无法代替站长要求的真实语义提取，正文不记录。"
+    "requiresAuth": false,
+    "requiresBilling": false
   },
-  {
-    "id": "manual",
-    "title": "Free Invoice Generator",
-    "jtbd": "Turn manually entered client, business, and line-item details into a live invoice preview and a watermark-free PDF.",
-    "inputs": [
-      {
-        "id": "seller",
-        "kind": "text",
-        "label": "From",
-        "required": true
-      },
-      {
-        "id": "buyer",
-        "kind": "text",
-        "label": "Bill to",
-        "required": true
-      },
-      {
-        "id": "item",
-        "kind": "text",
-        "label": "Description",
-        "required": true
-      },
-      {
-        "id": "qty",
-        "kind": "number",
-        "label": "Quantity",
-        "required": true
-      },
-      {
-        "id": "rate",
-        "kind": "number",
-        "label": "Unit price",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Invoice preview",
-      "description": "实时明细、总额与无水印文件"
-    },
-    "acceptance": [
-      {
-        "id": "pair",
-        "given": {
-          "seller": "Oak",
-          "buyer": "Pine",
-          "item": "Design",
-          "qty": "3",
-          "rate": "75"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "225"
-          },
-          {
-            "do": "click",
-            "target": "[data-reviewed]"
-          },
-          {
-            "do": "download",
-            "target": "Export watermark-free PDF",
-            "type": "pdf"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "手填和文件生成均在浏览器内。"
-  },
-  {
-    "id": "project",
-    "title": "Freelance Invoice Generator",
-    "jtbd": "Turn entered freelance hours, rates, and fixed fees into an editable project invoice and a watermark-free PDF.",
-    "inputs": [
-      {
-        "id": "hours",
-        "kind": "number",
-        "label": "Hours",
-        "required": true
-      },
-      {
-        "id": "rate",
-        "kind": "number",
-        "label": "Hourly rate",
-        "required": true
-      },
-      {
-        "id": "fee",
-        "kind": "number",
-        "label": "Fixed fee",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Project invoice",
-      "description": "可改工时行、固定费行与合计下载"
-    },
-    "acceptance": [
-      {
-        "id": "mixed",
-        "given": {
-          "hours": "4",
-          "rate": "65",
-          "fee": "35"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "295"
-          },
-          {
-            "do": "click",
-            "target": "[data-reviewed]"
-          },
-          {
-            "do": "download",
-            "target": "Export watermark-free PDF",
-            "type": "pdf"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "只在本机计算与下载。"
-  },
-  {
-    "id": "proposal",
-    "title": "Proforma Invoice Generator",
-    "jtbd": "Turn entered parties, proposed charges, and terms into a clearly labeled proforma preview and a watermark-free PDF.",
-    "inputs": [
-      {
-        "id": "seller",
-        "kind": "text",
-        "label": "From",
-        "required": true
-      },
-      {
-        "id": "buyer",
-        "kind": "text",
-        "label": "Bill to",
-        "required": true
-      },
-      {
-        "id": "charge",
-        "kind": "number",
-        "label": "Proposed charge",
-        "required": true
-      },
-      {
-        "id": "terms",
-        "kind": "text",
-        "label": "Terms",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Proforma invoice",
-      "description": "拟议费用条款与明确标头的实时预览和文件"
-    },
-    "acceptance": [
-      {
-        "id": "quote",
-        "given": {
-          "seller": "Oak",
-          "buyer": "Pine",
-          "charge": "630",
-          "terms": "Net 15"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Proforma"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "630"
-          },
-          {
-            "do": "click",
-            "target": "[data-reviewed]"
-          },
-          {
-            "do": "download",
-            "target": "Export watermark-free PDF",
-            "type": "pdf"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "拟议报价只留在浏览器。"
-  },
-  {
-    "id": "sequence",
-    "title": "Invoice Number Generator",
-    "jtbd": "Generate and copy the next invoice number from a prefix, previous number or starting value, and padding, and flag collisions with numbers known on this device.",
-    "inputs": [
-      {
-        "id": "prefix",
-        "kind": "text",
-        "label": "Prefix"
-      },
-      {
-        "id": "previous",
-        "kind": "text",
-        "label": "Previous number"
-      },
-      {
-        "id": "start",
-        "kind": "number",
-        "label": "Starting value"
-      },
-      {
-        "id": "padding",
-        "kind": "number",
-        "label": "Digits",
-        "required": true
-      }
-    ],
-    "output": {
-      "label": "Invoice number",
-      "description": "补位编号、本机冲突提示、复制反馈与带入草稿"
-    },
-    "acceptance": [
-      {
-        "id": "next",
-        "given": {
-          "prefix": "INV-",
-          "previous": "INV-0042",
-          "padding": "4"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "INV-0043"
-          },
-          {
-            "do": "click",
-            "target": "Copy invoice number"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Copied"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "只与本机已知编号比较。"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn pasted notes, email, or chat into a source-checked editable invoice draft and export the reviewed invoice as a watermark-free PDF.","Turn manually entered client, business, and line-item details into a live invoice preview and a watermark-free PDF.","Turn entered freelance hours, rates, and fixed fees into an editable project invoice and a watermark-free PDF.","Turn entered parties, proposed charges, and terms into a clearly labeled proforma preview and a watermark-free PDF.","Generate and copy the next invoice number from a prefix, previous number or starting value, and padding, and flag collisions with numbers known on this device."],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
   "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "eb356e66465b8c06befae48b6cef67d53a89ef386f1fc864f529bbce05c7f5ed",
   "assetPlan": [],
   "recipeCss": ":root{--background:#ffd0dd;--surface:#fffafb;--surface-alt:#ffacc3;--text:#331324;--accent:#971043;--on-accent:#ffffff;--line:#825065;--radius:12px}body{color:var(--text);background:var(--background);font-family:'Public Sans',sans-serif;line-height:1.6}h1,h2,h3{font-family:'Red Hat Display',sans-serif;letter-spacing:-.035em}a,summary{color:var(--accent);text-underline-offset:.2em}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-primary{background:var(--accent);color:white;border-radius:8px}.ss-primary:hover{background:#76042f}.ss-primary:active{background:#570021;transform:translateY(2px)}.ss-primary[aria-disabled=true],button:disabled{background:#edabc1;color:#53132d;opacity:1}textarea,input,select,.ss-drop,.ss-secondary{background:white;color:var(--text);border:2px solid var(--line);border-radius:8px;accent-color:var(--accent)}:is(input,select,textarea,.ss-drop,.ss-secondary):hover,.ss-drop.drag-over{outline:2px solid var(--accent)}.ss-drop.drag-over,.ss-secondary:active{background:var(--background)}:focus-visible{outline:3px solid #74002c;outline-offset:3px}td,output{font-variant-numeric:tabular-nums}mark{background:var(--background);color:var(--text)}progress{appearance:none;border:0;background:#ffd0dd}progress::-webkit-progress-bar{background:#ffd0dd}progress::-webkit-progress-value{background:#971043}progress::-moz-progress-bar{background:#971043}[data-state=result] output,[data-state=result] [data-tool-output],[data-tool-output][data-state=success]{animation:arrive .18s ease-out}@keyframes arrive{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "draft",
-    "manual",
-    "project",
-    "proposal",
-    "sequence"
+    "executableCapabilityIds": [
+      "draft",
+      "manual",
+      "project",
+      "proposal",
+      "sequence"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Invoices",
-    "links": [
-      {
-        "label": "AI Invoice Generator",
-        "href": "/"
-      },
-      {
-        "label": "Free Invoice Generator",
-        "href": "/online-invoice-generator-free/"
-      },
-      {
-        "label": "Freelance Invoice Generator",
-        "href": "/freelance-invoice-generator/"
-      },
-      {
-        "label": "Proforma Invoice Generator",
-        "href": "/proforma-invoice-generator/"
-      },
-      {
-        "label": "Invoice Number Generator",
-        "href": "/invoice-number-generator/"
-      }
-    ]
-  },
-  {
-    "title": "Site",
-    "links": [
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Invoices",
+      "links": [
+        {
+          "label": "AI Invoice Generator",
+          "href": "/"
+        },
+        {
+          "label": "Free Invoice Generator",
+          "href": "/online-invoice-generator-free/"
+        },
+        {
+          "label": "Freelance Invoice Generator",
+          "href": "/freelance-invoice-generator/"
+        },
+        {
+          "label": "Proforma Invoice Generator",
+          "href": "/proforma-invoice-generator/"
+        },
+        {
+          "label": "Invoice Number Generator",
+          "href": "/invoice-number-generator/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "Check amounts and payment terms before sending your invoice."
 }

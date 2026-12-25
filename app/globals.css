@@ -62,3 +62,4 @@ button,summary{cursor:pointer}button.quiet{background:transparent;min-height:34p
   body:has(.ss-index) main.info .ss-section:first-child .ss-container{display:grid;grid-template-columns:minmax(0,var(--ss-measure)) minmax(16rem,1fr);column-gap:var(--space-l-xl)}
   body:has(.ss-index) main.info .ss-section:first-child .ss-container>*{grid-column:1}
 }
+main#main > .ss-hero ~ .ss-section.ss-lines > .ss-container {inline-size:100%; margin-inline:0;grid-column:feature}

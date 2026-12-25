@@ -32,5 +32,5 @@ export function Sequence({u}:{u:Labels}){
  selection?.removeAllRanges();selection?.addRange(range);
  try{status(document.execCommand('copy')?u.copied:u.copyError)}catch{status(u.copyError)}
  }}}>{u.copy}</button><a href={'/online-invoice-generator-free/#number='+encodeURIComponent(result)}>{u.useNumber}</a></div>{copied}</div>}
- </ToolFrame></div><figure data-shipsite-sample className="example"><figcaption>{u.sample}: {sample.previous} → {next(sample)}</figcaption><button className="quiet" onClick={()=>{edit(prior||sample);keep(prior?undefined:v);document.getElementById('previous')?.focus()}}>{prior?u.restore:u.trySample}</button></figure></>
+ </ToolFrame></div><figure data-shipsite-sample className="example"><figcaption>{u.sample}: {sample.previous} → {next(sample)}</figcaption><button className="quiet" data-shipsite-example onClick={()=>{edit(prior||sample);keep(prior?undefined:v);document.getElementById('previous')?.focus()}}>{prior?u.restore:u.trySample}</button></figure></>
 }

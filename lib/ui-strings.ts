@@ -17,6 +17,7 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
+  affiliateDisclosure:'This is an affiliate link. We may earn a commission if you buy through it.',
   operatorEmail:'hello@aiinvoicegenerator.org',
   skip:'Skip to content', menu:'Menu', address:'hello@aiinvoicegenerator.org', credit:'Made with ShipSite.ai',
   source:'Paste work notes, email, or chat', addNotes:'Add notes to build a draft', generate:'Build draft from source', working:'Extracting invoice details', cancel:'Cancel',

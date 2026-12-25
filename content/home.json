@@ -19,110 +19,106 @@
     {
       "id": "source",
       "title": "Start with the agreement",
-      "body": "Paste the part of the conversation that establishes what the client agreed to pay. A short excerpt that includes the final approval is easier to check than an entire email thread.",
+      "body": "Paste the part of your notes, email or chat that tells you what to bill. Keep the last reply that changes the price, even if the original quote looks complete.",
       "steps": [
         {
-          "title": "Keep the job and rate together",
-          "body": "Try this sample: ‘Website copy edits, 2 hours at USD 50/hour.’ The record names the work, the time spent, and the price per hour. It supports a USD 100 charge."
+          "title": "Name each job",
+          "body": "‘Website copy edits, 2 hours at USD 50/hour’ gives you a description, a quantity and a rate. If the client also approved a separate design fee, give it a line of its own."
         },
         {
-          "title": "Include the final reply",
-          "body": "If a client approved a revised scope in chat, include that reply with the relevant quote. A message that says ‘approved’ without the quote doesn’t identify the work or the price it refers to."
+          "title": "Keep the approval in context",
+          "body": "A reply saying ‘go ahead with the second option’ needs the quote it refers to. Leave out rejected options so you can spot an extra charge at a glance."
         },
         {
-          "title": "Separate work from discussion",
-          "body": "Leave out quoted signatures, unrelated projects, and personal details that don’t belong on the bill. If one email mixes accepted work and possible future work, identify the accepted work before pasting."
+          "title": "Remove private details",
+          "body": "Delete signatures, bank details and messages about other clients. You can add billing addresses in the editor after the draft comes back."
         }
       ]
     },
     {
       "id": "review",
-      "title": "Check against the source",
-      "body": "Compare the draft with your original record before sending. Missing details stay blank; a blank tax field is not a statement that no tax applies.",
+      "title": "Check the draft line by line",
+      "body": "Choose Build draft from source, then compare the editable fields with your original record. The preview updates as you correct them.",
       "steps": [
         {
-          "title": "Identify who owes the payment",
-          "body": "The person who approved the work may not be the person or business that pays for it. Use the billing name and address the client gave you, rather than copying a name from the email signature."
+          "title": "Confirm the payer",
+          "body": "Check Bill to against the legal name on the order. The person who approved the work may be an employee of the company that owes you payment."
         },
         {
-          "title": "Resolve conflicting figures",
-          "body": "If the stated amount differs from the quantity multiplied by the rate, check which figure the client approved. Correct the draft with the agreed figure rather than choosing whichever total looks more plausible."
+          "title": "Reconcile the figures",
+          "body": "Two hours at USD 50 should give you USD 100. If the client approved a flat USD 90 instead, enter one unit at that price. Don’t bill both ways."
         },
         {
-          "title": "Confirm the payment deadline",
-          "body": "Compare the due date with the agreed terms. For example, if the client agreed to pay 15 days after the issue date, don’t count from the day you finished the work."
+          "title": "Fill in the blanks",
+          "body": "Look in More options for dates, tax and notes. A missing rate or a blank tax field means you need to check the agreement or your records, not that the charge is zero."
         },
         {
-          "title": "Check what the currency means",
-          "body": "A dollar sign alone may not distinguish U.S. dollars from Canadian dollars. Use the currency in the agreement, especially when you and your client work in different countries."
+          "title": "Match the reference",
+          "body": "Check the invoice number against your register. If the customer gave you a purchase order number, include it in the notes so their accounts team can match the bill."
         }
       ]
     },
     {
       "id": "limits",
-      "title": "Free use and waitlists",
-      "body": "You can use AI parsing for free up to 3 times a day. When you choose to parse, the text you submit is sent to our server for processing. Filling out the form by hand is always free, and neither manual entry nor downloads uses a parse.",
+      "title": "Free use and privacy",
+      "body": "You can use AI parsing for free up to 3 times a day. When you choose to parse, the text you submit is sent to our server for processing.",
       "items": [
         {
-          "title": "When parsing is unavailable",
-          "body": "Keep working in the editor rather than waiting for the allowance to reset. While a parse is running, you can continue with manual entry if you prefer."
+          "title": "What leaves your browser",
+          "body": "The server passes the submitted text to its AI provider. Use the manual form if the agreement must stay on your device. See the [privacy policy](/privacy/) for details."
         },
         {
-          "title": "Batch Pack",
-          "body": "$5 for 20 batch AI parses, proposed for freelancers who want to prepare several drafts at the end of a project without a subscription."
+          "title": "When parsing stops",
+          "body": "The daily allowance is shared by IP address. A short pause between requests also applies. If you reach a limit or the service is unavailable, you can still enter items by hand and download a PDF for free."
         },
         {
-          "title": "Monthly Review",
-          "body": "$9/month for up to 60 invoice drafts per month, proposed for recurring billing and for reviewing details scattered across multiple messages."
-        },
-        {
-          "title": "Join the waitlist",
-          "body": "No payment today. These plans are not available to purchase."
+          "title": "What the waitlist means",
+          "body": "The proposed batch option would cover 20 AI parses for $5. Joining the waitlist records your interest only. It does not start a subscription, charge a card or raise your allowance."
         }
       ]
     },
     {
       "id": "export",
-      "title": "Inspect the finished file",
-      "body": "Use the live preview to read the invoice as your client will see it. PDF export uses the browser’s layout, not AI, and leaves no watermark.",
+      "title": "Inspect the PDF",
+      "body": "The browser lays out the document from the fields you reviewed. No AI call is needed to export it, and the PDF has no watermark.",
       "steps": [
         {
-          "title": "Make each charge recognizable",
-          "body": "Replace a note like ‘misc. edits’ with the deliverable the client agreed to pay for. If their approval names a publication, page, or billing period, use that reference in the description."
+          "title": "Read the total as a client",
+          "body": "Compare the subtotal with the work you listed. Follow any discount, tax or deposit through to the amount still due. Make sure the currency matches the one agreed."
         },
         {
-          "title": "Open the saved copy",
-          "body": "If a long description runs onto another page, check that the continuation is readable and the amount is easy to match to the work. Send the copy you inspected, not an earlier download."
+          "title": "Confirm your review",
+          "body": "Tick the review box and choose Export watermark-free PDF. If you spot a mistake, change the field in the draft and review the revised figures before exporting again."
         },
         {
-          "title": "Send it through your billing channel",
-          "body": "Downloading the file does not send it or request payment through the site. Attach it to your billing email or send it through the client’s invoice portal, if they require one."
+          "title": "Open the downloaded file",
+          "body": "Read the saved document before attaching it to your message. Check long descriptions and payment instructions, especially if the invoice spans several pages."
         }
       ]
     },
     {
       "id": "related",
-      "title": "Choose the right invoice",
-      "body": "Start from the record you have and the document your client expects.",
+      "title": "Which document fits the job?",
+      "body": "The same piece of work can need different documents as it moves from a proposal to a payment request.",
       "items": [
         {
-          "title": "Project work",
-          "body": "Use the [freelance invoice generator](/freelance-invoice-generator/) when the bill combines time spent with a fixed project fee and you want to show those charges separately."
+          "title": "Before approval",
+          "body": "For an estimate, use a proforma with the proposed terms. Give it a separate reference so the client won’t mistake it for the final bill."
         },
         {
-          "title": "Proposed charges",
-          "body": "If the client needs a preliminary document to approve before you bill them, prepare a [proforma invoice](/proforma-invoice-generator/) instead of sending a final request for payment."
+          "title": "After delivery",
+          "body": "For time billed against a project, show the hours and rate. For a milestone, name the accepted deliverable and bill the agreed installment."
         },
         {
-          "title": "The next reference",
-          "body": "Use the [invoice number generator](/invoice-number-generator/) to continue a sequence. If you bill from more than one device, compare the proposed number with your own records."
+          "title": "After payment",
+          "body": "Keep the payment confirmation with the issued invoice. If the client asks for another copy, resend that document rather than creating a second charge."
         }
       ]
     },
     {
       "id": "ownership",
       "title": "Who runs the tool",
-      "body": "This is an independent site run by its owner. Read [about the tool](/about/) for its purpose and the [terms of use](/terms/) before using it for client billing."
+      "body": "This is an independent site run by its owner. Read [about the tool](/about/) and the [terms of service](/terms/) before using it for client billing."
     },
     {
       "id": "finish",
@@ -132,16 +128,32 @@
   ],
   "faq": [
     {
-      "question": "Does a draft follow me to another browser?",
-      "answer": "No. Drafts and saved business headers stay in the browser where you created them. Clearing that browser’s site data can erase them. See the [privacy policy](/privacy/) for details."
+      "question": "Do I need an account?",
+      "answer": "No. You can start with work notes or type your own line items without signing in."
     },
     {
-      "question": "Should I keep the copy I sent?",
-      "answer": "Yes. The [IRS recordkeeping guide](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep) lists invoices as supporting business documents. File the sent copy with the matching approval or work record. Consult the [IRS retention guidance](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records) before discarding records; how long you need them depends on what they document."
+      "question": "Can I try it without sharing client information?",
+      "answer": "Yes. Choose Try an example to work with fictional billing details. Restore your work when you’re done."
     },
     {
-      "question": "How do I report an invoice that looks wrong?",
-      "answer": "Use the [contact form](/contact/) and describe the field or page that looks wrong, what you expected to see, and which browser you used. If a sample helps, replace names, addresses, and payment details with fictional ones."
+      "question": "Will editing a draft use another parse?",
+      "answer": "No. Editing quantities, adding lines and changing the payment terms all happen in the browser."
+    },
+    {
+      "question": "Does my draft follow me to another browser?",
+      "answer": "No. Drafts and saved business details stay in this browser. Clearing site data can erase them, so keep your own copy of issued invoices."
+    },
+    {
+      "question": "Does the tool send the invoice to my client?",
+      "answer": "No. You choose the recipient and send the downloaded file yourself."
+    },
+    {
+      "question": "What should I keep with a sent invoice?",
+      "answer": "Keep the approval, the work record and the exact copy you sent. The [IRS recordkeeping guide](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep) lists invoices as supporting business documents for US businesses."
+    },
+    {
+      "question": "How do I report a problem?",
+      "answer": "Use the [contact form](/contact/) to describe the field, expected result and browser you used. Replace real names, addresses and payment information with fictional examples."
     }
   ],
   "schema": {
