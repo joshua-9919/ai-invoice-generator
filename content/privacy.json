@@ -1,34 +1,55 @@
 {
-  "title": "AI Invoice Generator | Privacy",
-  "description": "See what stays in your browser, what is sent for AI parsing, and what information is used to operate the site.",
-  "h1": "Privacy",
-  "heroText": "Manual invoice entry keeps your billing details in your browser. If you choose AI parsing, the text you submit leaves your device.",
+  "title": "Privacy Policy \u2014 AI Invoice Generator",
+  "description": "Privacy Policy for AI Invoice Generator: data practices, commitments, and how to reach the operator.",
+  "h1": "Privacy Policy",
+  "heroText": "This page states the privacy policy for AI Invoice Generator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "ai-processing",
-      "title": "Text sent for parsing",
-      "body": "Submitted text goes to the site and its AI provider to extract invoice fields. Before pasting an email or chat, remove unrelated messages, passwords, and payment card details."
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "usage-data",
-      "title": "Limits and usage events",
-      "body": "The site uses your IP address to enforce AI usage limits. Usage events record actions such as PDF downloads or AI parsing attempts without including invoice text."
+      "id": "parsing",
+      "title": "Submitting work notes",
+      "body": "You can use AI parsing for free up to 3 times a day. When you choose to parse, the text you submit is sent to our server for processing. Cloudflare Workers AI extracts invoice fields. We do not store the submitted notes in our database or include them in analytics. Remove sensitive details before using [AI Invoice Generator](/)."
     },
     {
-      "id": "messages",
-      "title": "Messages and waitlist",
-      "body": "The site uses your contact details and message to respond to your request. If you join the waitlist, the address you provide is used to follow up about the offer."
+      "id": "cookies",
+      "title": "Cookies and browser storage",
+      "body": "Manual invoice details, saved drafts, business headers and number history stay in this browser. Clearing site data removes those records, but not PDFs you downloaded. We use no non-essential cookies."
     },
     {
-      "id": "privacy-requests",
-      "title": "Privacy requests",
-      "body": "Use the [contact form](/contact/) to ask about information you've shared, or read how to [clear saved drafts](/cookies/) from this browser. This is an independent site run by its owner."
+      "id": "processors",
+      "title": "Processors",
+      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings). No other party receives it."
+    },
+    {
+      "id": "retention",
+      "title": "Retention",
+      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it. When that period ends, the data is deleted."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://site.example/privacy/"
+    "name": "Privacy Policy",
+    "dateModified": "2026-12-25"
   }
 }

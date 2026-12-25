@@ -1,29 +1,25 @@
 {
-  "title": "AI Invoice Generator | Cookies and Browser Storage",
-  "description": "See which invoice details your browser saves and what happens when you clear saved site data.",
-  "h1": "Cookies and Browser Storage",
-  "heroText": "This page explains the browser storage used to keep your invoice work available on your device. This is an independent site run by its owner.",
+  "title": "Cookie Policy — AI Invoice Generator",
+  "description": "Cookie Policy for AI Invoice Generator: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for AI Invoice Generator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "stored-data",
-      "title": "What stays saved",
-      "body": "The site uses local browser storage rather than cookies to keep invoice drafts and reusable business headers. On a shared device, clear saved site data before handing it over."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "clear-data",
-      "title": "Clearing site data",
-      "body": "Use your browser's site settings to remove the saved information for this site. Clearing it removes those drafts and headers, but does not delete PDFs you've already downloaded."
-    },
-    {
-      "id": "sent-data",
-      "title": "Data sent to the site",
-      "body": "For information that leaves the browser, see the [privacy policy](/privacy/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://site.example/cookies/"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-25"
   }
 }

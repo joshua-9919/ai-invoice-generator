@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id TEXT PRIMARY KEY NOT NULL, path TEXT NOT NULL, payload TEXT NOT NULL, email TEXT NOT NULL CHECK(length(email) BETWEEN 3 AND 254), message TEXT NOT NULL CHECK(length(trim(message)) BETWEEN 1 AND 4000), created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')));
+CREATE INDEX IF NOT EXISTS idx_contact_created ON shipsite_contact_messages(created_at DESC);
+CREATE TABLE IF NOT EXISTS waitlist (email TEXT NOT NULL COLLATE NOCASE CHECK(length(email) BETWEEN 3 AND 254), tier TEXT NOT NULL CHECK(tier IN ('batch','monthly')), created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')), PRIMARY KEY(email,tier));
+CREATE INDEX IF NOT EXISTS idx_waitlist_tier_created ON waitlist(tier,created_at DESC);
+CREATE TABLE IF NOT EXISTS rate_limits (route TEXT NOT NULL CHECK(route IN ('contact','waitlist')), scope TEXT NOT NULL CHECK(scope IN ('source_hour','route_day')), bucket TEXT NOT NULL, expires_at INTEGER NOT NULL, hits INTEGER NOT NULL DEFAULT 0 CHECK(hits>=0), PRIMARY KEY(route,scope,bucket,expires_at));
+CREATE INDEX IF NOT EXISTS idx_limits_expiry ON rate_limits(expires_at);
+CREATE TABLE IF NOT EXISTS shipsite_events (id TEXT PRIMARY KEY, name TEXT, path TEXT, props TEXT, occurred_at TEXT, sid TEXT);
+CREATE INDEX IF NOT EXISTS event_time ON shipsite_events(occurred_at);
+CREATE TABLE IF NOT EXISTS usage_counters (bucket TEXT PRIMARY KEY,hits INTEGER NOT NULL,expires INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS usage_expiry ON usage_counters(expires);
+CREATE TABLE IF NOT EXISTS model_reservations (id TEXT PRIMARY KEY, bucket TEXT NOT NULL, created INTEGER NOT NULL, cents INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS reservations_time ON model_reservations(created);
+CREATE INDEX IF NOT EXISTS reservations_source ON model_reservations(bucket,created);

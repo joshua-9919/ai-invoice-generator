@@ -24,7 +24,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-25 · Owner authorizes real same-origin Workers AI invoice parsing on explicit submission and production launch on aiinvoicegenerator.org after QA; obsolete local-only and no-launch draft restrictions are superseded. — why: The owner explicitly corrected both old constraints; enforce IP and budget limits server-side and keep manual PDF export independent. (from run_4183c467-e75)
 
 ## Open issues
 - 2026-12-25 · 首页冻结稿第29行仍称设备解析，构建时必须纠正为主动提交到站点及模型提供方，并核对五页可见问答及结构化数据。 — why: 隐私页第5、9行与站长最新授权均明确文本离开设备。 (from run_5ed638a9-259-design)

@@ -43,3 +43,22 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+:root{--surface:#fffafb;--surface-alt:#ffacc3;--accent:#971043;--on-accent:white;--line:#825065;--radius:12px;--sheet:#ffd0dd;--ink:#331324;--berry:#791038}
+body{background:var(--sheet);color:var(--ink);font-family:'Public Sans',Arial,sans-serif;line-height:1.6}
+h1,h2,h3,strong,.brand{font-family:'Red Hat Display',Arial,sans-serif;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
+p{text-wrap:pretty}a,summary,button.quiet{color:var(--berry);text-decoration:underline;text-underline-offset:.2em}
+.brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:clamp(17px,2vw,22px);color:var(--ink)}.brand img{width:36px;height:36px}.ss-footer{background:var(--surface-alt)}.ss-header [aria-current=page]{font-weight:700}
+.skip{position:fixed;left:12px;top:-120px;z-index:40;padding:10px 20px;border-radius:8px;background:white}.skip:focus{top:12px}
+.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-primary{background:var(--accent);color:white;border-radius:8px;font-weight:700}.ss-primary:hover{background:#71042c}.ss-primary:active{background:#52001f;transform:translateY(2px)}.ss-primary[aria-disabled=true],button:disabled{background:#edabc1;color:#53132d}.ss-primary[aria-disabled=true]:hover{outline:2px solid var(--accent)}
+input,textarea,select{background:white;border:2px solid var(--line);border-radius:8px;color:var(--ink);font:inherit;accent-color:var(--accent);min-width:0;max-width:100%;font-variant-numeric:tabular-nums}
+input:hover,textarea:hover,select:hover,a:hover,summary:hover,button.quiet:hover{outline:2px solid var(--accent);outline-offset:2px}:focus-visible{outline:3px solid #74002c;outline-offset:3px}input:disabled,textarea:disabled,select:disabled{background:#ede3e8;color:#684052}textarea::placeholder,input::placeholder{color:#705361}textarea{resize:vertical}
+button,summary{cursor:pointer}button.quiet{background:transparent;min-height:34px;border:0;font:inherit}button.quiet:active{background:var(--surface-alt);color:var(--ink)}button:disabled{cursor:not-allowed}progress{accent-color:var(--accent);width:100%}mark{background:var(--sheet);color:inherit}[role=alert]{color:#82072b;font-weight:700}
+[data-state=result] [data-tool-output], [data-state=success] [data-tool-output]{animation:arrive .18s ease-out}@keyframes arrive{from{transform:translateY(4px);opacity:.4}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit;font-family:'Red Hat Display',sans-serif;font-size:clamp(16px,2vw,21px);letter-spacing:-.03em}.brand img{width:34px;height:34px}.jump{position:fixed;top:8px;left:8px;z-index:50;transform:translateY(-160%);padding:12px 20px;background:white}.jump:focus{transform:none}.messageBox form{display:grid;gap:16px;width:100%}.messageBox{display:grid;gap:12px;justify-items:start}.ss-footer a{display:inline-flex;align-items:center;min-height:32px;overflow-wrap:anywhere}.ss-footer{background:#ffacc3}.ss-header a[aria-current]{font-weight:700;text-decoration:underline}.ss-header-drawer{background:#fffafb;padding:20px}
+.pair,.ticket,.example{display:grid;gap:16px}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}.ticket{padding:24px;background:var(--sheet);border-radius:16px;overflow-wrap:anywhere}.ticket strong{font-size:clamp(28px,4vw,56px);line-height:1.12;font-variant-numeric:tabular-nums}.example{margin:32px auto;text-align:center;justify-items:center}.ss-repel{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.info .ss-band{background:#ffdee7}.info .ss-section:first-child{background:#ffacc3}.info a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.info .reply{font-weight:700;font-size:clamp(16px,2vw,26px)}.chapters{display:flex;gap:12px 24px;flex-wrap:wrap}.info form{display:grid;gap:16px;background:#fffafb;padding:clamp(18px,3vw,40px);border-radius:16px}.info form textarea{min-height:150px}
+@media (min-width:64rem){
+  body:has(.ss-index) main.info,body:has(.info) .ss-index {--ss-measure: min(46rem,65vw)}
+  body:has(.ss-index) main.info .ss-section:first-child .ss-container{display:grid;grid-template-columns:minmax(0,var(--ss-measure)) minmax(16rem,1fr);column-gap:var(--space-l-xl)}
+  body:has(.ss-index) main.info .ss-section:first-child .ss-container>*{grid-column:1}
+}

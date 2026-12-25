@@ -59,5 +59,21 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
-NEXT_PUBLIC_SITE_URL = "https://prj-8d189fef-c0d-ai-invoice-gene.shipsite-preview.dev"
+NEXT_PUBLIC_SITE_URL = "https://aiinvoicegenerator.org"
 SHIPSITE_ENVIRONMENT = "production"
+
+[env.preview.ai]
+binding = "AI"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "ai-invoice-generator-preview"
+database_id = "d41a41d5-3d6e-4601-a9a8-a3815fd382a4"
+
+[env.production.ai]
+binding = "AI"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "ai-invoice-generator-production"
+database_id = "9f9cbfab-9e17-474e-8816-5671a1ac865b"

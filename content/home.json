@@ -61,7 +61,7 @@
     {
       "id": "limits",
       "title": "Free use and waitlists",
-      "body": "AI parsing runs on this device and is free up to 3 times per day. Filling out the form by hand is always free, and neither manual entry nor downloads uses a parse.",
+      "body": "You can use AI parsing for free up to 3 times a day. When you choose to parse, the text you submit is sent to our server for processing. Filling out the form by hand is always free, and neither manual entry nor downloads uses a parse.",
       "items": [
         {
           "title": "When parsing is unavailable",
