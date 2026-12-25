@@ -1,0 +1,134 @@
+{
+  "title": "Invoice Number Generator | AI Invoice Generator",
+  "description": "Use the invoice number generator to copy the next number in your sequence and check for matches among invoice numbers known on this device.",
+  "h1": "Invoice Number Generator",
+  "heroText": "Use the invoice number generator to continue a sequence or start a new one. Get a number you can copy, based on your prefix, previous number or starting value, and the digits you want to show. No account needed.",
+  "ctas": [
+    {
+      "label": "Copy invoice number",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "number-formats",
+      "title": "Pick a number format",
+      "body": "Choose a format that makes sense when you see it in a bank memo or a client email. What matters is being able to find the corresponding bill later.",
+      "items": [
+        {
+          "title": "Plain sequence",
+          "body": "Use 42 followed by 43 if you keep one billing series and don’t need a label. This is a practical choice when you’re continuing a simple spreadsheet register."
+        },
+        {
+          "title": "Prefix and padding",
+          "body": "Use a prefix of INV- and four digits to turn a previous number of INV-0042 into INV-0043. The leading zeros are padding: they give early numbers the same width without changing their value."
+        },
+        {
+          "title": "Year in the prefix",
+          "body": "A number like 2027-001 can help when you file by billing year. If you restart the numeric sequence each year, keep the year in the full reference so the first bill of each year looks different."
+        }
+      ]
+    },
+    {
+      "id": "pick-start",
+      "title": "Move an existing sequence",
+      "body": "When switching tools, use your billing register rather than a draft folder as the record of which numbers you’ve issued.",
+      "steps": [
+        {
+          "title": "Find the latest issued number",
+          "body": "Look up the most recent issued number in the series you intend to keep. The latest file by modification date might be a correction to an older document, not the end of the sequence."
+        },
+        {
+          "title": "Use a starting value for a new series",
+          "body": "If nothing has been issued in the new series, choose the first value directly. For example, a starting value of 100 with a prefix of STUDIO- gives you STUDIO-100, not STUDIO-101."
+        },
+        {
+          "title": "Put the result on the bill",
+          "body": "Paste the copied number into the [free online invoice generator](/online-invoice-generator-free/). Record the reference you actually issued next to the client and issue date so a later search identifies the document."
+        }
+      ]
+    },
+    {
+      "id": "duplicate-checks",
+      "title": "Check for duplicates",
+      "body": "The invoice number generator flags collisions with numbers known on this device. Treat the result as a local check, not a reservation of that number.",
+      "items": [
+        {
+          "title": "Check elsewhere you bill",
+          "body": "If you’ve issued bills from a different browser or device, check your register there too. For example, your laptop may have no record of a bill sent from your phone."
+        },
+        {
+          "title": "Look up a match",
+          "body": "If a number is flagged, open the corresponding record before issuing anything. It could be the draft you meant to finish or a different bill whose number you shouldn’t reuse."
+        },
+        {
+          "title": "Coordinate shared billing",
+          "body": "If another person also prepares invoices, agree on who assigns the next reference. Otherwise both people can pick the same candidate before either adds it to the shared record."
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "Use the full reference",
+      "body": "Ask clients to include the full reference in their payment memo, including any prefix and leading zeros. If the work began with a [proforma invoice](/proforma-invoice-generator/), use the final bill’s reference for payment correspondence."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs this site",
+      "body": "This is an independent site run by its owner."
+    },
+    {
+      "id": "finish",
+      "title": "Get your next number",
+      "body": "Continue your sequence in the tool above."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Should I fill a gap left by a voided invoice?",
+      "answer": "Keep the voided number in your own records with its status, rather than assigning it to an unrelated bill. That way, if someone finds a copy of the voided document, its reference still points to the right record."
+    },
+    {
+      "question": "What if my existing invoice numbers end in letters?",
+      "answer": "Use a numeric sequence for the part you want this tool to advance. If you’re preparing a bill with a one-off reference that doesn’t follow that pattern, enter the reference directly in the [freelance invoice generator](/freelance-invoice-generator/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Invoice Number Generator",
+        "url": "https://site.example/invoice-number-generator/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Invoice Generator"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should I fill a gap left by a voided invoice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keep the voided number in your own records with its status, rather than assigning it to an unrelated bill. That way, if someone finds a copy of the voided document, its reference still points to the right record."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my existing invoice numbers end in letters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use a numeric sequence for the part you want this tool to advance. If you’re preparing a bill with a one-off reference that doesn’t follow that pattern, enter the reference directly in the freelance invoice generator."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

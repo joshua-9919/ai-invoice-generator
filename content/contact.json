@@ -1,0 +1,34 @@
+{
+  "title": "AI Invoice Generator | Contact",
+  "description": "Report a problem with an invoice draft or PDF, suggest a change, or ask about your data.",
+  "h1": "Contact",
+  "heroText": "Use the form to send a message and include an email address where you can receive a reply. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "report",
+      "title": "Unexpected draft or PDF",
+      "body": "Tell us what you entered, what you got, and what you expected. Use a short example with fictional client details; for a PDF problem, include the browser and device you used."
+    },
+    {
+      "id": "requests",
+      "title": "Suggestions and waitlist",
+      "body": "For a feature request, describe the invoicing step you'd like to change. For a waitlist question, include the email address you used to join."
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy and deletion",
+      "body": "Tell us what information your request concerns without pasting a full invoice. The [privacy policy](/privacy/) explains what information the site receives."
+    },
+    {
+      "id": "support-scope",
+      "title": "What we can't resolve",
+      "body": "The form isn't a way to contact your client, resolve an unpaid invoice, or get tax advice."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "url": "https://site.example/contact/"
+  }
+}

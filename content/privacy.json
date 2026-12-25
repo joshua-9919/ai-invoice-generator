@@ -1,0 +1,34 @@
+{
+  "title": "AI Invoice Generator | Privacy",
+  "description": "See what stays in your browser, what is sent for AI parsing, and what information is used to operate the site.",
+  "h1": "Privacy",
+  "heroText": "Manual invoice entry keeps your billing details in your browser. If you choose AI parsing, the text you submit leaves your device.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "ai-processing",
+      "title": "Text sent for parsing",
+      "body": "Submitted text goes to the site and its AI provider to extract invoice fields. Before pasting an email or chat, remove unrelated messages, passwords, and payment card details."
+    },
+    {
+      "id": "usage-data",
+      "title": "Limits and usage events",
+      "body": "The site uses your IP address to enforce AI usage limits. Usage events record actions such as PDF downloads or AI parsing attempts without including invoice text."
+    },
+    {
+      "id": "messages",
+      "title": "Messages and waitlist",
+      "body": "The site uses your contact details and message to respond to your request. If you join the waitlist, the address you provide is used to follow up about the offer."
+    },
+    {
+      "id": "privacy-requests",
+      "title": "Privacy requests",
+      "body": "Use the [contact form](/contact/) to ask about information you've shared, or read how to [clear saved drafts](/cookies/) from this browser. This is an independent site run by its owner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/privacy/"
+  }
+}

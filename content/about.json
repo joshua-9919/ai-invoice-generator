@@ -1,0 +1,29 @@
+{
+  "title": "AI Invoice Generator | About",
+  "description": "See who runs the site and how it turns freelance work notes into invoice drafts you can review.",
+  "h1": "About AI Invoice Generator",
+  "heroText": "This is an invoicing tool for freelancers billing clients for project work.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How drafts are made",
+      "body": "The [invoice tool](/) sends pasted notes to an AI service and opens the extracted fields as an editable draft, leaving missing details blank. Your browser builds the PDF and keeps the draft on that device; it won't follow you to another browser."
+    },
+    {
+      "id": "boundaries",
+      "title": "What it leaves out",
+      "body": "The site doesn't create accounts, send invoices to clients, or collect their payments."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs it",
+      "body": "This is an independent site run by its owner. Use the [contact form](/contact/) to reach the owner about the invoice tool."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "url": "https://site.example/about/"
+  }
+}

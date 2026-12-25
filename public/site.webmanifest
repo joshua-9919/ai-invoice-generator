@@ -1,0 +1,16 @@
+{
+  "name": "AI Invoice Generator",
+  "short_name": "AI Invoice Generator",
+  "description": "Turn work notes into an editable invoice. Review each field and download a watermark-free PDF without an account.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffd0dd",
+  "theme_color": "#ffd0dd",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

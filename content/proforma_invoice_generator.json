@@ -1,0 +1,138 @@
+{
+  "title": "Proforma Invoice Generator | AI Invoice Generator",
+  "description": "Use the free proforma invoice generator to show a client proposed charges and terms. Review the preview and download a watermark-free PDF.",
+  "h1": "Proforma Invoice Generator",
+  "heroText": "Use this proforma invoice generator to show a client what you propose to charge before you issue a bill. Enter the parties, proposed charges and terms, then review the clearly labeled preview and download a watermark-free PDF. No account needed.",
+  "ctas": [
+    {
+      "label": "Download proforma PDF",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "sample",
+      "title": "A sample project",
+      "body": "For a proposed workshop, enter Harbor Studio as the seller and a client’s organization as the buyer. Break the proposal into line items that the buyer can approve or question individually.",
+      "steps": [
+        {
+          "title": "Price the workshop",
+          "body": "Enter two sessions at $300 each. Name the sessions if they cover different topics; the client should be able to tell what the $600 covers without reading your original email."
+        },
+        {
+          "title": "Add materials separately",
+          "body": "Enter one materials fee at $75. That makes the proposed subtotal $675 before any applicable tax. A separate charge makes it clear what would change if the client supplies the materials."
+        },
+        {
+          "title": "Define the scope",
+          "body": "Note that the price covers up to 12 participants and that the date will be confirmed separately. This tells the client which part of the proposal still needs agreement."
+        }
+      ]
+    },
+    {
+      "id": "estimate-vs-invoice",
+      "title": "Choose the right document",
+      "body": "Pick the document by what the client needs to do next, not by how polished it looks. The same workshop can call for a different document at each stage.",
+      "items": [
+        {
+          "title": "Estimate for early planning",
+          "body": "Use an estimate when the client needs a rough budget while the scope is still open. For instance, you may not yet know whether the workshop needs one instructor or two."
+        },
+        {
+          "title": "Proforma for approval",
+          "body": "Use a proforma invoice when someone needs a specific breakdown to approve the spend. A client’s purchasing contact may want the proposed fees in invoice form before issuing a purchase order."
+        },
+        {
+          "title": "Invoice for billing",
+          "body": "When it’s time to request payment under the agreed terms, issue the actual bill with the [free online invoice generator](/online-invoice-generator-free/). Use the approved scope rather than an earlier version of the proposal."
+        }
+      ]
+    },
+    {
+      "id": "before-sending",
+      "title": "Before you send",
+      "body": "Check the document against the latest proposal, then read it as if you were the person approving the purchase.",
+      "steps": [
+        {
+          "title": "Identify the buyer",
+          "body": "Check whether the purchasing contact wants the parent company or a subsidiary named. The person who requested the work may not be the entity approving the expense."
+        },
+        {
+          "title": "Confirm the invoice currency",
+          "body": "Use USD or another currency code rather than relying on a dollar sign alone. Check that any tax amount reflects the treatment you’ve confirmed for this transaction."
+        },
+        {
+          "title": "Check the terms",
+          "body": "If the price is valid only through a particular date, say so explicitly. Don’t present an offer expiration as a payment due date; the two dates answer different questions."
+        },
+        {
+          "title": "Read the finished preview",
+          "body": "Inspect long descriptions and notes for awkward line breaks. Check the document title as well, especially if the client forwards the file to someone who hasn’t seen your message."
+        }
+      ]
+    },
+    {
+      "id": "revisions",
+      "title": "When the scope changes",
+      "body": "If a client asks for a revision, keep a copy of what you sent before replacing it. In your message with the updated document, name the changed charge so the buyer knows which version to review."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs this site",
+      "body": "This is an independent site run by its owner."
+    },
+    {
+      "id": "finish",
+      "title": "Prepare your proforma",
+      "body": "Use the tool above when your proposed charges are ready to review."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What if my proposal is based on an email thread?",
+      "answer": "Use the [AI Invoice Generator](/) to turn the thread into an editable draft. Before using those details for a proposal, separate the terms the client accepted from alternatives that were only discussed."
+    },
+    {
+      "question": "Can I use the same reference for a proforma and a bill?",
+      "answer": "Keep the proposal reference separate from the final invoice number if you need to distinguish the documents in your records. Use the [invoice number generator](/invoice-number-generator/) for the billing sequence and mention the earlier reference in your notes if the buyer needs it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Proforma Invoice Generator",
+        "url": "https://site.example/proforma-invoice-generator/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Invoice Generator"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What if my proposal is based on an email thread?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the AI Invoice Generator to turn the thread into an editable draft. Before using those details for a proposal, separate the terms the client accepted from alternatives that were only discussed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the same reference for a proforma and a bill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keep the proposal reference separate from the final invoice number if you need to distinguish the documents in your records. Use the invoice number generator for the billing sequence and mention the earlier reference in your notes if the buyer needs it."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

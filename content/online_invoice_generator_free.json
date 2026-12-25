@@ -1,0 +1,148 @@
+{
+  "title": "Online Invoice Generator Free | AI Invoice Generator",
+  "description": "Use AI Invoice Generator to make an online invoice free of charge. Enter your billing details, review the invoice, and save a watermark-free PDF.",
+  "h1": "Free Online Invoice Generator",
+  "heroText": "Make an online invoice free of charge with AI Invoice Generator. Start with your own billing details and enter them directly. No account is needed, and manual entry does not use the AI allowance.",
+  "ctas": [
+    {
+      "label": "Create invoice",
+      "href": "#tool",
+      "primary": true
+    },
+    {
+      "label": "See a sample invoice",
+      "href": "#sample",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "manual-review",
+      "title": "Check the billing details",
+      "body": "Use the manual invoice when the information is already in front of you. Review the draft against the agreement before treating it as a bill the client can act on.",
+      "steps": [
+        {
+          "title": "Identify both parties",
+          "body": "Use the business name your client expects to see on the bill. On the buyer side, use the name from the purchase order or contract rather than the name of the person who requested the work."
+        },
+        {
+          "title": "Separate the dates",
+          "body": "The issue date tells the client when you billed them. The due date says when payment is expected. If the terms say payment is due 15 days after issue, check the actual calendar date before entering it."
+        },
+        {
+          "title": "Check the tax amount",
+          "body": "If sales tax applies, verify which charges are taxable and what amount belongs on the invoice before entering it. A blank tax field is not a determination that no tax is owed."
+        }
+      ]
+    },
+    {
+      "id": "sample",
+      "title": "Try a one-line invoice",
+      "body": "For a fictional example, North Studio is billing Fern Books for proofreading a spring catalog. Both parties agreed to a single fee of $240 for the full catalog.",
+      "steps": [
+        {
+          "title": "Describe the deliverable",
+          "body": "Use “Spring catalog proofreading, final copy” rather than “services.” The more specific description tells the buyer which delivery the bill covers without requiring a separate explanation by email."
+        },
+        {
+          "title": "Enter the agreed charge",
+          "body": "Use a quantity of one and a unit price of $240. The line amount is $240. The subtotal represents that single charge before any applicable tax; it is not a record of payment."
+        },
+        {
+          "title": "State the payment terms",
+          "body": "Add the payment instructions you have agreed to share with the client in the notes. If payment requires a reference, say what to use so you can identify the transfer later."
+        }
+      ]
+    },
+    {
+      "id": "local-pdf",
+      "title": "Review and save the PDF",
+      "body": "The live preview and watermark-free PDF export are made in your browser. Read the preview as if you were the person receiving the bill.",
+      "steps": [
+        {
+          "title": "Look for awkward breaks",
+          "body": "Check long business names, multiline addresses, and descriptions that wrap. If a description is hard to scan, shorten it to the billable deliverable and keep supporting detail in the message you send with the invoice."
+        },
+        {
+          "title": "Open the downloaded file",
+          "body": "Give the file a recognizable name, such as invoice-104-fern-books.pdf. Open that saved copy before you attach it so you can confirm you picked the intended document rather than an older draft with a similar filename."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Start from a message",
+      "body": "If the details are scattered through email or chat, use the [AI Invoice Generator for pasted text](/) to turn the relevant excerpt into a draft instead of copying each charge by hand."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs this site",
+      "body": "This is an independent site run by its owner."
+    },
+    {
+      "id": "finish",
+      "title": "Ready to create your invoice?",
+      "body": "[Create your invoice](#tool)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will my draft be there on another device?",
+      "answer": "No. Drafts and reusable business details are stored in the browser you used. Clearing that browser's site data removes them. See the [privacy policy](/privacy/) for how the site handles your information."
+    },
+    {
+      "question": "What if I don’t know the next invoice number?",
+      "answer": "Check the last number in your own records first, then use the [invoice number generator](/invoice-number-generator/) to continue the sequence. Your own records are the reference if you have issued bills elsewhere."
+    },
+    {
+      "question": "Does creating the invoice collect the payment?",
+      "answer": "No. An invoice records what you are asking the client to pay. Send the file to the client yourself and use the payment method you arranged with them."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Invoice Generator",
+        "url": "https://site.example/online-invoice-generator-free/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will my draft be there on another device?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Drafts and reusable business details are stored in the browser you used. Clearing that browser's site data removes them. See the privacy policy for how the site handles your information."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I don’t know the next invoice number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check the last number in your own records first, then use the invoice number generator to continue the sequence. Your own records are the reference if you have issued bills elsewhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does creating the invoice collect the payment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. An invoice records what you are asking the client to pay. Send the file to the client yourself and use the payment method you arranged with them."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

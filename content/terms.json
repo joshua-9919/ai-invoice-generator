@@ -1,0 +1,35 @@
+{
+  "title": "AI Invoice Generator | Terms of Use",
+  "description": "Read the terms for preparing invoice drafts, checking your figures, and joining the waitlist.",
+  "h1": "Terms of Use",
+  "heroText": "Use [AI Invoice Generator](/) to prepare invoices for your own work. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "review",
+      "title": "Before you send",
+      "body": "Check the invoice number, amounts, and any sales tax before sending an invoice. You're responsible for the final document and for meeting the rules that apply to your business."
+    },
+    {
+      "id": "permission",
+      "title": "Permission to share",
+      "body": "Only paste material you have permission to share for processing. Read the [privacy policy](/privacy/) before submitting client messages."
+    },
+    {
+      "id": "access",
+      "title": "Free use and waitlist",
+      "body": "Manual invoicing is always free. AI parsing is limited to 3 times per day and may be paused while manual invoicing remains available.",
+      "items": [
+        {
+          "title": "$5 / 20 AI parses",
+          "body": "The proposed batch pack is a waitlist offer. Joining it does not charge you or give you extra parses."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/terms/"
+  }
+}

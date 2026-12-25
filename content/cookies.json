@@ -1,0 +1,29 @@
+{
+  "title": "AI Invoice Generator | Cookies and Browser Storage",
+  "description": "See which invoice details your browser saves and what happens when you clear saved site data.",
+  "h1": "Cookies and Browser Storage",
+  "heroText": "This page explains the browser storage used to keep your invoice work available on your device. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "stored-data",
+      "title": "What stays saved",
+      "body": "The site uses local browser storage rather than cookies to keep invoice drafts and reusable business headers. On a shared device, clear saved site data before handing it over."
+    },
+    {
+      "id": "clear-data",
+      "title": "Clearing site data",
+      "body": "Use your browser's site settings to remove the saved information for this site. Clearing it removes those drafts and headers, but does not delete PDFs you've already downloaded."
+    },
+    {
+      "id": "sent-data",
+      "title": "Data sent to the site",
+      "body": "For information that leaves the browser, see the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/cookies/"
+  }
+}
